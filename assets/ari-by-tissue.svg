@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 222" width="880" height="222" role="img" aria-labelledby="title desc">
+  <title id="title">Direct k-means clustering on the same ridge leverage samples</title>
+  <desc id="desc">In Table 4, Ordered Des Raj weighting raises mean adjusted Rand index from 0.273 to 0.455 in mouse bone marrow and lowers it from 0.714 to 0.523 in human lung.</desc>
+  <style>
+    text {font: 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: #182e46}
+    .panel {fill: #f4f8fb}
+    .grid {stroke: #d8e3eb; stroke-width: 1}
+    .axis {fill: #526880; font-size: 14px}
+    .bold {font-weight: 650}
+    .num {font-weight: 600; font-variant-numeric: tabular-nums}
+    .raw {fill: #f4f8fb; stroke: #536c88; stroke-width: 2.8}
+    .dr {fill: #007b72}
+    .flow {stroke: #168e84; stroke-width: 3.5}
+    @media (prefers-color-scheme: dark) {
+      text {fill: #e6edf3}
+      .panel {fill: #122134}
+      .grid {stroke: #30455d}
+      .axis {fill: #a6bcd1}
+      .raw {fill: #122134; stroke: #b7c8e0}
+      .dr {fill: #61e4c4}
+      .flow {stroke: #52ceb8}
+    }
+  </style>
+  <rect class="panel" width="880" height="222" rx="14"/>
+  <text class="bold" x="26" y="34">Adjusted Rand index</text>
+  <circle class="raw" cx="290" cy="29" r="5.5"/>
+  <text x="306" y="34">Equal weights</text>
+  <circle class="dr" cx="467" cy="29" r="6.5"/>
+  <text x="483" y="34">Ordered Des Raj</text>
+  <text class="bold" x="850" y="34" text-anchor="end">Change</text>
+  <path class="grid" d="M26 52H854 M222 64V184 M382 64V184 M542 64V184 M702 64V184"/>
+  <g class="grid" stroke-dasharray="4 4">
+    <path d="M222 101H702 M222 167H702"/>
+  </g>
+  <text class="bold" x="26" y="96">Bone marrow</text>
+  <text class="axis" x="26" y="116">Mouse</text>
+  <text class="bold" x="26" y="162">Lung</text>
+  <text class="axis" x="26" y="182">Human</text>
+  <!-- Map ARI to the horizontal axis with x = 222 + 800 (ARI - 0.2). -->
+  <path class="flow" d="M280.4 101H426 M633.2 167H480.4"/>
+  <path class="dr" d="M391 94l12 7-12 7z M515.4 160l-12 7 12 7z"/>
+  <circle class="raw" cx="280.4" cy="101" r="6.5"/>
+  <circle class="raw" cx="633.2" cy="167" r="6.5"/>
+  <circle class="dr" cx="426" cy="101" r="8"/>
+  <circle class="dr" cx="480.4" cy="167" r="8"/>
+  <g text-anchor="middle">
+    <text class="num" x="280.4" y="84">0.273</text>
+    <text class="num dr" x="426" y="84">0.455</text>
+    <text class="num" x="633.2" y="150">0.714</text>
+    <text class="num dr" x="480.4" y="150">0.523</text>
+    <text class="axis" x="222" y="205">0.2</text>
+    <text class="axis" x="382" y="205">0.4</text>
+    <text class="axis" x="542" y="205">0.6</text>
+    <text class="axis" x="702" y="205">0.8</text>
+  </g>
+  <g text-anchor="end">
+    <text class="num" x="850" y="106">+0.182</text>
+    <text class="num" x="850" y="172">−0.191</text>
+  </g>
+</svg>

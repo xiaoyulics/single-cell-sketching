@@ -1,239 +1,282 @@
-# Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees
-
-[![Paper (PDF)](https://img.shields.io/badge/Paper-PDF-B31B1B.svg)](paper/Randomized_Subsampling_for_Single_Cell.pdf)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](pyproject.toml)
-[![AnnData / Scanpy](https://img.shields.io/badge/Ecosystem-Scanpy%20%7C%20AnnData-1f77b4.svg)](src/scsketch/anndata_api.py)
-[![Tests](https://img.shields.io/badge/Tests-pytest-0A9EDC.svg)](tests/test_scsketch.py)
-
-Official Python library (`scsketch`) and full reproducibility suite for:
-
-> **Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees**  
-> **Xiaoyu Li**¹, **Luke Thompson**², **Zheng Gao**¹, **Dai Shi**³, **Jiaojiao Jiang**¹, **Junbin Gao**², **Andi Han**²  
-> ¹University of New South Wales &ensp; ²University of Sydney &ensp; ³University of Cambridge  
-> Author contact: `xiaoyu.li2@unsw.edu.au`
-
 <p align="center">
-  <img src="assets/fig1_overview.png" width="96%" alt="The sketching triple and opposite task and tissue responses across single-cell atlases">
+  <img src="assets/scsketch.png" width="100%" alt="scsketch — Single-cell subsampling in Python. An illustrated point cloud highlights selected cells.">
 </p>
 
----
+<p align="center">
+  <a href="paper/Randomized_Subsampling_for_Single_Cell.pdf"><strong>Paper&nbsp;(PDF)</strong></a> &emsp;
+  <a href="#quickstart"><strong>Quickstart</strong></a> &emsp;
+  <a href="#task-guide"><strong>Task&nbsp;guide</strong></a> &emsp;
+  <a href="#methods"><strong>Methods</strong></a> &emsp;
+  <a href="#reproduce-the-results"><strong>Reproduce</strong></a> &emsp;
+  <a href="#citation"><strong>Citation</strong></a>
+</p>
 
-## Overview
+<p align="center">
+  <strong>Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical&nbsp;Guarantees</strong><br>
+  Xiaoyu&nbsp;Li, Luke&nbsp;Thompson, Zheng&nbsp;Gao, Dai&nbsp;Shi, Jiaojiao&nbsp;Jiang, Junbin&nbsp;Gao, Andi&nbsp;Han
+</p>
 
-Subsampling single-cell transcriptomic atlases to $m \ll n$ cells accelerates downstream clustering, reference-to-query annotation transfer, and differential expression (DE) marker discovery. Existing single-cell sketching tools largely optimize **geometric or spectral fidelity**—covering plaid boxes, maximizing $k$-center distances, or sampling via leverage and coreset scores—and pass the selected cells with **equal weights $1/m$** to downstream learners.
+**scsketch** draws a small sample from a single-cell atlas and records the draw order and cell weights. Reuse the same sample for clustering, cell-type annotation and marker discovery.
 
-This repository decouples **cell selection** from **population measure reconstruction** and **downstream task contracts** via an explicit sketching triple $(\mathcal{L}, \mathbf{w}, \mathcal{F}_{\mathrm{task}})$:
+## What changes when you reweight the same cells?
 
-1. **Closed-Form $O(m)$ Ordered Des Raj Reconstruction (`des_raj_weights`)**: Production `replace=False` reservoir samplers draw ordered sequences $(I_1, \dots, I_m)$ whose Horvitz–Thompson marginal inclusion probabilities $\pi_i$ lack closed forms at atlas scale. Conditioning on sequential arrival order yields closed-form $O(m)$ population-unbiased weights
-   $$W_{I_t}^{\mathrm{DR}} = \frac{m - t + R_t / p_{I_t}}{m n}, \qquad R_t = 1 - \sum_{s < t} p_{I_s},$$
-   which satisfy $\mathbb{E}[W_i^{\mathrm{DR}}] = 1/n$ identically and variance-dominate $m$ independent Hansen–Hurwitz draws on fixed Hilbert-space targets.
-2. **Sample-Weighted Downstream Interfaces (`weighted_kmeans`, `weighted_ridge_transfer`, `kish_welch_markers`)**: Connects Ordered Des Raj weights directly to weighted Lloyd $k$-means (`direct` or `1nn` cohort assignment), weighted regularized ridge transfer, and Kish-$n_{\mathrm{eff}}$-adjusted one-versus-rest Welch marker discovery.
-3. **Anytime-Valid Query-Projected Ville Certification (`ville_certify_ridge`)**: Projects candidate–rival contrasts through the unlabeled full-cohort regularized Gram inverse $\mathbf{A} = \frac{1}{n}\mathbf{X}^\top\mathbf{X} + \lambda\mathbf{I}_d$ *before* revealing labels, certifying query-level agreement with the full-reference ridge predictor at familywise error $\le \delta$ across all stopping prefixes ($69.6\%$ of $46{,}080$ in-atlas evaluations and $70.9\%$ of $42{,}899$ held-out donor queries certified at $m = 4{,}000$, with **zero** false certifications observed).
-4. **Unified 13-Mechanism Benchmark & Reproducibility Suite (`reproducibility/`)**: Full verification scripts, locked 85-fold donor split registry, precomputed shard summaries across 9 primary atlases ($457{,}884$ cells), 10 external `CELLxGENE` tracks, and 2.06 million human cells (`AIDA` + `Embryo`).
+We fit k-means twice on each ridge leverage score (RLS) sample. Switching from equal weights to **Ordered Des Raj** weights raised the adjusted Rand index in mouse bone marrow and lowered it in human lung.
 
----
+<p align="center">
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/ari-by-tissue-mobile.svg">
+  <img src="assets/ari-by-tissue.svg" width="100%" alt="Equal to Ordered Des Raj weights. Mean adjusted Rand index rose from 0.273 to 0.455 in mouse bone marrow and fell from 0.714 to 0.523 in human lung.">
+</picture>
+</p>
 
-## Installation
+[Table 4](paper/Randomized_Subsampling_for_Single_Cell.pdf) · Mean over five sketch sizes (250–4,000 cells) and ten seeds per size, with nearest-center assignment.
 
-Install the core `scsketch` package (requires only `numpy`, `scipy`, and `scikit-learn`):
+<details>
+<summary><strong>Figure 1</strong> · How selection, weighting and the downstream task interact</summary>
+
+![Figure 1. A mouse bone marrow sketch illustrates the sampling law, cell weights and task. Panels compare clustering and rare-type transfer across tissues.](assets/fig1_overview.png)
+
+In this 500-cell sketch, rare populations make up 93 of the draws (18.6%) but only 5.1% of the original bone marrow atlas. Giving every sampled cell the same weight carries that enrichment into a weighted mean. For 1-nearest-neighbor transfer, changing positive weights leaves the nearest prototype unchanged.
+
+</details>
+
+## Quickstart
+
+### Installation
+
+The core package requires [Python 3.9+](pyproject.toml), NumPy, SciPy and scikit-learn. The [demo](examples/quickstart_demo.py) generates its own data.
 
 ```bash
 git clone https://github.com/xiaoyulics/single-cell-sketching.git
 cd single-cell-sketching
-pip install -e .
-```
-
-Optional extras for `AnnData`/`Scanpy` workflows, unit tests, or third-party baseline wrappers (`geosketch`, `scsampler`, `numba`):
-
-```bash
-pip install -e ".[anndata,dev]"
-# Full third-party benchmark baselines:
-pip install -e ".[benchmarks,dev]"
-```
-
----
-
-## Quickstart
-
-### 1. `Scanpy` / `AnnData` Integration (3 Lines)
-
-```python
-import scanpy as sc
-from scsketch import sketch_adata
-
-# Subsample m = 2,000 cells from 50-D PCA while recording O(m) Ordered Des Raj weights
-adata_sub = sketch_adata(adata, m=2000, method="rls", use_rep="X_pca", alpha=0.9, seed=0)
-
-# Per-cell reconstruction weights & draw provenance are stored directly on adata_sub.obs:
-#   adata_sub.obs["scsketch_des_raj_weight"]  -> population-unbiased W_i^DR (E[W_i^DR] = 1/n)
-#   adata_sub.obs["scsketch_norm_weight"]     -> unit-sum weights for sample_weight learners
-#   adata_sub.obs["scsketch_rank"]            -> sequential arrival order 1..m
-```
-
-### 2. Weighted Clustering, Marker Discovery & Anytime Ville Certification (`NumPy`)
-
-```python
-from scsketch import (
-    sketch,
-    whitened_gram_error,
-    weighted_kmeans,
-    kish_welch_markers,
-    ville_certify_ridge,
-)
-
-# 1. Draw m = 1,000 distinct cells via regularized Ridge Leverage Scores (alpha = 0.9)
-res = sketch(X_ref_pca, m=1000, method="rls", alpha=0.9, seed=0)
-
-# 2. Check whitened Gram operator-norm error: equal 1/m vs. Ordered Des Raj weights
-print("Raw Gram error :", whitened_gram_error(X_ref_pca, res.indices, res.equal_weights))
-print("DR  Gram error :", whitened_gram_error(X_ref_pca, res.indices, res.des_raj_weights))
-
-# 3. Sample-weighted Lloyd k-means (restores bulk-lineage center allocation)
-cohort_clusters, sketch_clusters, centers = weighted_kmeans(
-    X_ref_pca, res, n_clusters=18, use_des_raj=True, assign="direct", seed=0
-)
-
-# 4. Kish-n_eff-weighted one-versus-rest Welch DE marker ranking on log-normalized counts
-top_markers = kish_welch_markers(
-    X_expr[res.indices], y_ref[res.indices], weights=res.des_raj_weights, top_n=25, gene_names=gene_names
-)
-
-# 5. Anytime-valid query-projected Ville certificate (uses ONLY the m sketched labels!)
-cert = ville_certify_ridge(
-    X_ref=X_ref_pca,
-    y_sketch=y_ref[res.indices],
-    X_query=X_query_pca,
-    sketch_res=res,
-    delta=0.05,
-)
-print(f"Certified {100 * cert.certified_fraction:.1f}% of queries at FWER <= 0.05")
-```
-
-Run the self-contained 5-second demonstration script directly:
-
-```bash
+python -m pip install -e .
 python examples/quickstart_demo.py
 ```
 
----
+The demo draws **800 of 9,584** synthetic reference cells. It compares rare-state prevalence, Gram matrix error and clustering, then checks which of 256 query predictions it can certify.
 
-## Practitioner Decision Guide
+### AnnData and Scanpy
 
-Match the selection proposal $\mathcal{L}$ and reconstruction measure $\mathbf{w}$ to your **downstream estimand** and **consumer weighting interface**:
+Install the optional dependencies with `python -m pip install -e ".[anndata]"`. Start with an `adata` object containing at least 2,000 cells and a PCA embedding.
 
-| Downstream Task | Consumer Interface | Recommended Selection Law $\mathcal{L}$ | Weighting $\mathbf{w}$ | Operational Note |
-|---|---|---|---|---|
-| **Unsupervised Clustering** | Accepts `sample_weight` (weighted $k$-means) | `rls` ($\alpha \in [0.75, 1]$) or `coreset_fl` | **Ordered Des Raj** $W^{\mathrm{DR}}$ | Counteracts peripheral center drift; compare raw vs. weighted fits under a shared assignment rule |
-| **Unsupervised Clustering** | Unweighted only (kNN graph + Leiden) | `uniform`, `kernel_herding`, or `rls` ($\alpha \le 0.25$) | Equal $1/m$ | Standard Leiden graphs do not absorb survey weights natively; limit leverage tilt at the source |
-| **Supervised Label Transfer** | $1$-NN / $5$-NN / Weighted Ridge | `rls` ($\alpha \in [0.75, 1]$) or `coreset` | Equal ($1$-NN) / **$W^{\mathrm{DR}}$** (Ridge) | $1$-NN is invariant to $\mathbf{w} > 0$; `rls` and `coreset` suppress rare absence while controlling incoming spillover |
-| **Certified Ridge Transfer** | Sequential label revelation ($m \ll n$) | `rls` ($\alpha = 0.9$) | **$W^{\mathrm{DR}}$** + `ville_certify_ridge` | Archive $(I_{1:m}, p_{I_{1:m}}, W_{1:m}^{\mathrm{DR}})$ ($24m$ bytes); anytime FWER $\le \delta$ across all stopping budgets |
-| **Marker-Gene Ranking (DE)** | Rare cell types ($f_c < 2\%$) | `coreset`, `rls`, or `geosketch` | Shared mask + two-sided check | Gains primarily reflect rare-contrast availability ($\ge 2$ cells per side) |
-| **Marker-Gene Ranking (DE)** | Common / multi-lineage balance | `uniform` ($m \ge 2{,}000$) or `rls` ($\alpha = 0.5$) + `kish_welch_markers` | **Kish-$n_{\mathrm{eff}}$ $W^{\mathrm{DR}}$** | Kish effective sample size $n_{\mathrm{eff}}$ improves common-type top-25 Welch overlap on unequal draws |
+```python
+from scsketch import sketch_adata
 
----
+assert "X_pca" in adata.obsm
+subset, draw = sketch_adata(
+    adata, m=2_000, method="rls",
+    use_rep="X_pca", alpha=0.9,
+    seed=0, return_result=True,
+)
+print(subset.shape)
+```
 
-## Supported Subsampling Mechanisms
+The [adapter](src/scsketch/anndata_api.py) records draw order in `subset.obs["scsketch_rank"]`. Without the PCA embedding, it converts sparse `adata.X` to a dense array.
 
-| Family | Method (`method=`) | Algorithmic Time ($n \times d$) | Law Class | Admits Exact $W^{\mathrm{DR}}$? |
-|---|---|---|:---:|:---:|
-| **I. Uniform & MMD** | `uniform` | $O(n)$ init / $O(m)$ draw | **P** | $1/m$ already unbiased |
-| **I. Uniform & MMD** | `kernel_herding` | $O(D_{\mathrm{rff}}\,n(d + m))$ | **D** | No (deterministic FW) |
-| **II. Geometric Covering** | `geosketch` | $O(T_{\mathrm{gs}}\,nd\log n)$ | **B** | No (box-restricted, order lost) |
-| **II. Geometric Covering** | `rpfps` | $O(ndr + nmr)$ | **D** | No (greedy argmax post-seed) |
-| **II. Geometric Covering** | `hopper` | $O(nmd)$ | **D** | No (greedy $k$-center post-seed) |
-| **II. Geometric Covering** | `treehopper` | $O(nd\log B_{\mathrm{tree}} + nmd / B_{\mathrm{tree}})$ | **D** | No (greedy leaf Hopper) |
-| **II. Geometric Covering** | `scsampler_b1` / `scsampler_b16` | $O(nd + nmd / B)$ | **D** | No (greedy $r^{-4d}$ potential) |
-| **III. RandNLA Leverage** | `rls` | $O(nd^2 + n + m\log m)$ | **P** | **Yes** ($O(m)$ closed form) |
-| **III. RandNLA Leverage** | `seurat_v5` | $O(nd + sd^2 + ndr + n + m\log m)$ | **P** | **Yes** ($O(m)$ closed form) |
-| **IV. Sensitivity Coreset** | `coreset` (guarded) | $O(ndb + n + m\log m)$ | **P** | **Yes** ($O(m)$ closed form) |
-| **IV. Sensitivity Coreset** | `coreset_fl` | $O(nd^2 + ndb + n + m\log m)$ | **P** | **Yes** ($O(m)$ closed form) |
+- **Fitting a model** · Use `scsketch_norm_weight` when the learner expects weights summing to one.
+- **Estimating a mean** · Use `scsketch_des_raj_weight` for an unbiased estimate of a fixed population mean.
 
-*(An additional source-label-aware `scValue` wrapper is included in `reproducibility/katana_suite/` as a quarantined oracle reference stratum.)*
+<details>
+<summary><strong>NumPy</strong> · Compare equal and weighted fits on a single draw</summary>
 
----
+Run this example with the core package. Replace `X` with your own dense cells-by-features matrix to use real data.
 
-## Reproducing Paper Theorems, Tables & Multi-Scale Experiments
+```python
+from sklearn.datasets import make_blobs
+from scsketch import sketch, weighted_kmeans, whitened_gram_error
 
-### 1. Run Unit Tests & Mathematical Theorem Verification (No Data Download Needed)
+X, _ = make_blobs(n_samples=5_000, centers=4, n_features=20, random_state=7)
+draw = sketch(X, m=500, method="rls", alpha=0.9, seed=0)
+
+for use_dr in (False, True):
+    weights = draw.des_raj_weights if use_dr else draw.equal_weights
+    error = whitened_gram_error(X, draw.indices, weights)
+    clusters, _, centers = weighted_kmeans(
+        X, draw, n_clusters=4, use_des_raj=use_dr, assign="direct", seed=0
+    )
+    print(use_dr, round(error, 4), clusters.shape)
+```
+
+`clusters` contains a label for every cell in `X`. Set `assign="1nn"` to give each cell the cluster label of its nearest sampled neighbor.
+
+</details>
+
+<details>
+<summary><strong>Marker genes</strong> · Rank one cell type against the rest</summary>
+
+Use the AnnData subset above with log-normalized expression in `subset.X` and cell-type labels in `subset.obs["cell_type"]`. The example converts only the sampled expression matrix to dense format.
+
+```python
+from scipy.sparse import issparse
+from scsketch import kish_welch_markers
+
+expr = subset.X.toarray() if issparse(subset.X) else subset.X
+markers = kish_welch_markers(
+    expr, subset.obs["cell_type"].to_numpy(),
+    weights=subset.obs["scsketch_des_raj_weight"].to_numpy(),
+    top_n=25, gene_names=subset.var_names,
+)
+```
+
+The [marker routine](src/scsketch/downstream.py) uses Kish effective sample sizes in a weighted Welch statistic. Check that each contrast has enough cells on both sides before interpreting a ranking.
+
+</details>
+
+<details>
+<summary><strong>Ridge transfer</strong> · Certify agreement using only the sampled labels</summary>
+
+Fix the full class vocabulary and query set before revealing labels. This self-contained example keeps 100 queries separate from the reference cohort.
+
+```python
+from sklearn.datasets import make_blobs
+from scsketch import sketch, ville_certify_ridge
+
+X, y = make_blobs(n_samples=3_100, centers=4, n_features=20, random_state=7)
+X_ref, X_query = X[:3_000], X[3_000:]
+draw = sketch(X_ref, m=500, method="rls", alpha=0.9, seed=0)
+cert = ville_certify_ridge(
+    X_ref=X_ref, y_sketch=y[draw.indices], X_query=X_query,
+    sketch_res=draw, classes=[0, 1, 2, 3], delta=0.05,
+)
+print(f"{cert.certified_fraction:.1%} certified")
+```
+
+The [Ville test](src/scsketch/certificates.py) checks whether each prediction agrees with the full-reference ridge classifier. It still needs all reference features and the full proposal vector. Theorem 3.6 controls the probability of any false certificate across stopping times for the specified family. A certified prediction can still differ from the true biological label.
+
+</details>
+
+## Task guide
+
+Choose a sampler based on how the [downstream analysis](src/scsketch/downstream.py) uses cell weights. The settings below are starting points from [Figure 10](paper/Randomized_Subsampling_for_Single_Cell.pdf). For RLS, `alpha=0` gives uniform sampling and `alpha=1` uses the full leverage scores.
+
+| Task | Try first | What to check |
+| :--- | :--- | :--- |
+| **Weighted k-means** | `rls` (α = 0.75–1) or `coreset_fl` | Compare equal and Ordered Des Raj weights with the same assignment rule. |
+| **Leiden** | Uniform, kernel herding or `rls` (α ≤ 0.25) | If the analysis ignores weights, compare against uniform sampling. |
+| **Label transfer** | `rls` (α = 0.75–1) or `coreset` | Check rare-type coverage and false positives for 1-NN. Test weighted votes for 5-NN and weighted fits for ridge. |
+| **Ridge audit** | `rls` (α = 0.9) | Save draw order, proposal probabilities and reference features for the Ville test. |
+| **Rare markers** (<2%) | `coreset`, `rls` or `geosketch` | Compare the same eligible contrasts, with at least two cells on each side. |
+| **Common markers** | `uniform` (m ≥ 2,000) or `rls` (α = 0.5) | Compare equal and weighted Welch rankings on the RLS sample. |
+
+## Methods
+
+[`sketch`](src/scsketch/samplers.py) provides **12 label-free samplers**. The paper also evaluates [scValue](reproducibility/katana_suite/katana_atlas_worker.py) separately because it sees source labels during selection.
+
+<details>
+<summary><strong>Sampler reference</strong> · Method names, selection laws and running times</summary>
+
+**P** gives every remaining cell positive probability at each draw. **B** restricts the draw to a box. **D** follows a deterministic path once the initial randomness is fixed. Ordered Des Raj weights apply to successive P draws without replacement. For uniform draws, equal weights are already unbiased.
+
+| Method | Law | Time for a dense matrix | Weights |
+| :--- | :---: | :--- | :--- |
+| `uniform` | P | $O(n)$ setup, $O(m)$ draw | Equal |
+| `rls` | P | $O(nd^2+T)$ | Equal or DR |
+| `seurat_v5` | P | $O(nd+sd^2+ndr+T)$ | Equal or DR |
+| `coreset` | P | $O(ndb+T)$ | Equal or DR |
+| `coreset_fl` | P | $O(nd^2+ndb+T)$ | Equal or DR |
+| `geosketch` | B | $O(T_{gs}nd\log n)$ | Equal |
+| `kernel_herding` | D | $O(Dn(d+m))$ | Equal |
+| `rpfps` | D | $O(ndr+nmr)$ | Equal |
+| `hopper` | D | $O(nmd)$ | Equal |
+| `treehopper` | D | $O(nd\log B+nmd/B)$ | Equal |
+| `scsampler_b1`, `scsampler_b16` | D | $O(nd+nmd/B)$ | Equal |
+| scValue (benchmark only) | Labels | $O(n_{tree}f_{try}n\log n)$ | Equal |
+
+[Table 1](paper/Randomized_Subsampling_for_Single_Cell.pdf) uses $n$ cells, $d$ features and $m$ draws, with $n \ge d$ and $T=n+m\log m$. Here $r$ is the projection dimension, $s$ the sketch row count, $b$ the pilot center count, $D$ the number of Fourier features, $B$ the number of leaves or shards and $T_{gs}$ the GeoSketch iteration count. For scValue, $n_{tree}$ counts trees and $f_{try}$ counts features tried per split.
+
+Install GeoSketch and scSampler via `python -m pip install -e ".[benchmarks]"`. Hopper and Treehopper also require [treehopper](https://github.com/bendemeo/hopper).
+
+</details>
+
+<details>
+<summary><strong>Ordered Des Raj weights</strong> · Recover a population mean from the draw order</summary>
+
+Let $I_t$ be the cell drawn at step $t$ and $p_i$ its original proposal probability. The remaining probability mass before the draw is $R_t$. The [implementation](src/scsketch/samplers.py) computes all weights in $O(m)$ time.
+
+$$
+R_t = 1 - \sum_{s<t}p_{I_s}, \qquad
+W_{I_t}^{\mathrm{DR}} = \frac{m-t+R_t/p_{I_t}}{mn}.
+$$
+
+For cells outside the sketch, set $W_i^{\mathrm{DR}}=0$. Then $\mathbb{E}[W_i^{\mathrm{DR}}]=1/n$. For a fixed Hilbert-space target, the estimator has mean squared error no larger than the Hansen–Hurwitz estimator based on $m$ independent draws (Theorem 3.1). Clustering can still change in either direction.
+
+To reuse the weights, save the ordered indices, their original proposal probabilities and the DR weights. These three 64-bit arrays take $24m$ bytes. Certification for new queries also requires the reference features and full proposal information.
+
+</details>
+
+## Reproduce the results
+
+The [benchmark results](reproducibility/katana_results/) cover nine primary atlases (457,884 cells), 85 held-out donor folds, ten external tracks and two large datasets, AIDA and Embryo (2.06 million cells combined).
+
+At **4,000 sampled labels**, the Ville test certified agreement with the full-reference ridge prediction on **69.6%** of in-atlas evaluations (32,071 of 46,080) and **70.9%** of held-out donor queries (30,408 of 42,899). The study observed zero false certificates in these evaluations.
+
+### Local checks and tables
+
+Run the [unit tests](tests/test_scsketch.py), [seven numerical checks](reproducibility/verify_v5_all_theorems.py) and [table generator](reproducibility/reduce_katana_results.py) from the repository root. You can use the bundled results without downloading any raw data.
 
 ```bash
-# Run unit tests for Ordered Des Raj unbiasedness, samplers, downstream learners, and Ville certificates
-pytest
-
-# Numerically verify all main theorems and finite-sample identities (Theorems 3.1-3.6 & Propositions C.1-C.3)
+python -m pip install -e ".[dev]" pandas
+python -m pytest -q
 python reproducibility/verify_v5_all_theorems.py
+python reproducibility/reduce_katana_results.py
 ```
 
-### 2. Regenerate All 12 Manuscript LaTeX Tables From Precomputed Benchmark Shards
+The last command writes 12 LaTeX tables to `reproducibility/monograph/tables/` and refreshes [`reduced_summary.json`](reproducibility/katana_results/reduced_summary.json).
 
-All 102 shard outputs across the 9 primary atlases ($457{,}884$ cells), 85 held-out donor folds ($65$ biological clusters), 10 external `CELLxGENE` tracks, and 2.06 million human cells (`AIDA` + `Embryo`) are archived in `reproducibility/katana_results/`:
+<details>
+<summary><strong>Raw data and cluster jobs</strong> · Katana setup and example workers</summary>
 
-```bash
-cd reproducibility
-python reduce_katana_results.py
-# Writes all 12 LaTeX summary tables into reproducibility/monograph/tables/
-```
-
-### 3. Re-Run Full Benchmarks From Public Raw-Count Single-Cell Releases
-
-All eleven primary, external, and million-cell cohorts are public de-identified datasets from `CELLxGENE` and `GEO` (`GSE132042`, `GSE169047`; asset UUIDs and SHA-256 manifests in `reproducibility/manifests/`):
+The [setup script](reproducibility/katana_setup_venv.sh) targets UNSW Katana with the `python/3.11.3` module. The [manifests](reproducibility/manifests/) identify the input datasets. Choose a directory with enough space for the raw H5AD files and use the same directory on compute nodes. The commands fetch the [Hopper revision](https://github.com/bendemeo/hopper/commit/35bc7cfbf50f6bfcedf30ad2593a1201d33998f8) required by the setup script.
 
 ```bash
-export SCSKETCH_DATA_DIR=/path/to/sc_sketch_data
+export SCSKETCH_DATA_DIR="$PWD/sc_sketch_data"
+assets="$SCSKETCH_DATA_DIR/assets"
+mkdir -p "$assets"
+cp reproducibility/manifests/datasets.tsv "$assets/"
+cp reproducibility/manifests/cross_atlas_manifest.lock.json "$assets/"
 
-# 1. Set up pinned benchmark virtual environment (numpy 1.26.4, scanpy 1.10.4, geosketch 1.3, scsampler 1.0.2, etc.)
+rev=35bc7cfbf50f6bfcedf30ad2593a1201d33998f8
+curl -fL "https://github.com/bendemeo/hopper/archive/$rev.tar.gz" \
+    -o "$assets/hopper-$rev.tar.gz"
 bash reproducibility/katana_setup_venv.sh
-
-# 2. Download public CELLxGENE / GEO .h5ad raw-count assets
+source "$SCSKETCH_DATA_DIR/venv/bin/activate"
 python reproducibility/katana_download_assets.py
-
-# 3. Execute multi-atlas, 85-fold LODO, external cross-atlas, and million-cell workers
-python reproducibility/katana_suite/katana_atlas_worker.py --atlas_idx 0 --root_dir "$SCSKETCH_DATA_DIR"
-python reproducibility/katana_suite/katana_strict_lodo_hvg.py --fold_idx 0 --root_dir "$SCSKETCH_DATA_DIR"
-python reproducibility/katana_suite/katana_turbo_1m.py --cohort aida --root_dir "$SCSKETCH_DATA_DIR"
 ```
 
----
+Once the [downloads](reproducibility/katana_download_assets.py) finish, run individual jobs on compute nodes. Both atlas workers take an atlas index from 0 to 8. The million-cell worker accepts `aida_1m` or `embryo_1m`.
 
-## Repository Structure
-
-```text
-single-cell-sketching/
-├── src/scsketch/                      # Installable Python package
-│   ├── samplers.py                    # 12 label-free samplers + O(m) Ordered Des Raj weights
-│   ├── downstream.py                  # Weighted k-means, weighted ridge, k-NN, Kish-n_eff Welch DE
-│   ├── certificates.py                # Pre-label query-projected Ville agreement certificates
-│   └── anndata_api.py                 # Scanpy / AnnData `sketch_adata` wrapper
-├── examples/quickstart_demo.py        # Self-contained runnable demo
-├── tests/test_scsketch.py             # Automated pytest suite
-├── assets/fig1_overview.png           # Architectural overview plate
-└── reproducibility/                   # Paper theorem verifier, shard results, workers & figure scripts
-    ├── verify_v5_all_theorems.py      # Standalone numerical checks for all theorems
-    ├── reduce_katana_results.py       # Shard-validated table reduction pipeline
-    ├── build_nature_plates_124.py     # Figure builders (Figs. 1, 2, 4)
-    ├── build_nature_plates_356789.py  # Figure builders (Figs. 3, 5, 6, 7, 8, 9)
-    ├── audit_lodo_registry.tsv        # 85-fold donor / developmental-unit split registry
-    ├── manifests/                     # Public dataset UUIDs and checksum manifests
-    ├── katana_results/                # Precomputed CSV/JSON benchmark outputs
-    └── katana_suite/                  # Multi-atlas, LODO, cross-atlas & million-cell workers + PBS templates
+```bash
+suite=reproducibility/katana_suite
+python "$suite/katana_atlas_worker.py" --atlas_idx 0
+python "$suite/katana_strict_lodo_hvg.py" --atlas_idx 0
+python "$suite/katana_turbo_1m.py" --tag aida_1m
 ```
 
----
+The [PBS templates](reproducibility/katana_suite/) expect worker scripts under `$SCSKETCH_DATA_DIR/code/`. Adapt those paths before submission. The [fold registry](reproducibility/audit_lodo_registry.tsv) records the donor splits.
+
+The scripts for [Figures 1, 2 and 4](reproducibility/build_nature_plates_124.py) and [legacy replay](reproducibility/audit_v4_replay.py) require additional `.npz` checkpoints that are absent from this repository. The table generator runs independently.
+
+</details>
 
 ## Citation
 
-If you find `scsketch` or our theoretical and empirical analyses useful in your research, please cite:
+[Paper (PDF)](paper/Randomized_Subsampling_for_Single_Cell.pdf) · [Citation metadata](CITATION.cff) · [Contact Xiaoyu Li](mailto:xiaoyu.li2@unsw.edu.au)
 
 ```bibtex
 @article{li2026randomized,
-  title   = {Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees},
-  author  = {Li, Xiaoyu and Thompson, Luke and Gao, Zheng and Shi, Dai and Jiang, Jiaojiao and Gao, Junbin and Han, Andi},
+  title   = {Randomized Subsampling for Single-Cell Data:
+             From Geometric Fidelity to Statistical Guarantees},
+  author  = {Li, Xiaoyu and Thompson, Luke and Gao, Zheng and Shi, Dai and
+             Jiang, Jiaojiao and Gao, Junbin and Han, Andi},
   journal = {To appear in arXiv},
   year    = {2026}
 }
 ```
 
+Xiaoyu Li and Zheng Gao · University of New South Wales<br>
+Luke Thompson, Jiaojiao Jiang, Junbin Gao and Andi Han · University of Sydney<br>
+Dai Shi · University of Cambridge
+
 ## License
 
-Released under the [MIT License](LICENSE).
+The software is available under the [MIT License](LICENSE).
