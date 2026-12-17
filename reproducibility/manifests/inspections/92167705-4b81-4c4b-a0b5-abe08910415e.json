@@ -1,0 +1,266 @@
+{
+  "benchmark_key": "lung",
+  "dataset_id": "3de0ad6d-4378-4f62-b37b-ec0b75a50d94",
+  "dataset_version_id": "92167705-4b81-4c4b-a0b5-abe08910415e",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/92167705-4b81-4c4b-a0b5-abe08910415e.h5ad",
+    "benchmark_key": "lung",
+    "dataset_id": "3de0ad6d-4378-4f62-b37b-ec0b75a50d94",
+    "dataset_version_id": "92167705-4b81-4c4b-a0b5-abe08910415e",
+    "downloaded_at_utc": "2026-07-24T09:38:55+00:00",
+    "elapsed_seconds": 8.556449063000002,
+    "filesize_bytes": 340444649,
+    "sha256": "8d6c0a035570d8c3430dbd77d022f0f0ca256429eb080874f69809a1d83318ff"
+  },
+  "inspected_at_utc": "2026-07-24T09:38:55+00:00",
+  "layers": [],
+  "obs_columns": [
+    "nCount_RNA",
+    "nFeature_RNA",
+    "seurat_clusters",
+    "donor_id",
+    "batch",
+    "celltype",
+    "lineage",
+    "assay_ontology_term_id",
+    "disease_ontology_term_id",
+    "author_cell_type",
+    "development_stage_ontology_term_id",
+    "tissue_ontology_term_id",
+    "cell_type_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "sex_ontology_term_id",
+    "is_primary_data",
+    "suspension_type",
+    "tissue_type",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 46500
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009922": 46500
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 1034,
+        "T cell": 3100,
+        "alveolar macrophage": 7620,
+        "basal cell": 204,
+        "blood vessel endothelial cell": 35,
+        "chondrocyte": 394,
+        "ciliated cell": 666,
+        "club cell": 1291,
+        "dendritic cell": 203,
+        "endothelial cell": 2767,
+        "endothelial cell of artery": 180,
+        "enucleate erythrocyte": 202,
+        "epithelial cell": 1219,
+        "fibroblast": 7073,
+        "goblet cell": 235,
+        "macrophage": 1148,
+        "mast cell": 129,
+        "monocyte": 2645,
+        "myofibroblast cell": 558,
+        "natural killer cell": 1071,
+        "pericyte": 803,
+        "pulmonary alveolar type 1 cell": 3618,
+        "pulmonary alveolar type 2 cell": 7226,
+        "pulmonary neuroendocrine cell": 68,
+        "smooth muscle cell": 449,
+        "unknown": 2206,
+        "vascular associated smooth muscle cell": 199,
+        "vein endothelial cell": 157
+      },
+      "unique_count": 28
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000057": 7073,
+        "CL:0000064": 666,
+        "CL:0000066": 1219,
+        "CL:0000071": 35,
+        "CL:0000084": 3100,
+        "CL:0000097": 129,
+        "CL:0000115": 2767,
+        "CL:0000138": 394,
+        "CL:0000158": 1291,
+        "CL:0000160": 235,
+        "CL:0000186": 558,
+        "CL:0000192": 449,
+        "CL:0000235": 1148,
+        "CL:0000236": 1034,
+        "CL:0000359": 199,
+        "CL:0000451": 203,
+        "CL:0000576": 2645,
+        "CL:0000583": 7620,
+        "CL:0000595": 202,
+        "CL:0000623": 1071,
+        "CL:0000646": 204,
+        "CL:0000669": 803,
+        "CL:0002062": 3618,
+        "CL:0002063": 7226,
+        "CL:0002543": 157,
+        "CL:1000223": 68,
+        "CL:1000413": 180,
+        "unknown": 2206
+      },
+      "unique_count": 28
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "3-year-old stage": 19081,
+        "31-year-old stage": 10393,
+        "31st week post-fertilization stage": 17026
+      },
+      "unique_count": 3
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 46500
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "D032": 4970,
+        "D046": 8894,
+        "D062": 4852,
+        "D088": 5903,
+        "D122": 3935,
+        "D139": 5217,
+        "D150": 6271,
+        "D175": 1778,
+        "D231": 4680
+      },
+      "unique_count": 9
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 46500
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 17578,
+        "male": 28922
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "nucleus": 46500
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "lung": 46500
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0002048": 46500
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 25799,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      46500,
+      25799
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1835934,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 10854.0,
+    "row_sum_median": 3496.0,
+    "row_sum_min": 593.0,
+    "sample_rows": 1000,
+    "value_max": 1022.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    46500,
+    25799
+  ],
+  "var_columns": [
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      46500,
+      25799
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1835934,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 5919.576171875,
+    "row_sum_median": 4236.17919921875,
+    "row_sum_min": 1772.3251953125,
+    "sample_rows": 1000,
+    "value_max": 10.415163040161133,
+    "value_min": 0.9398719668388367
+  }
+}

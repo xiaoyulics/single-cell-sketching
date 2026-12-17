@@ -1,0 +1,360 @@
+{
+  "benchmark_key": "intestine",
+  "dataset_id": "a357414d-2042-4eb5-95f0-c58604a18bdd",
+  "dataset_version_id": "6db4dfe6-d421-4287-a9dc-22eaa59be966",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/6db4dfe6-d421-4287-a9dc-22eaa59be966.h5ad",
+    "benchmark_key": "intestine",
+    "dataset_id": "a357414d-2042-4eb5-95f0-c58604a18bdd",
+    "dataset_version_id": "6db4dfe6-d421-4287-a9dc-22eaa59be966",
+    "downloaded_at_utc": "2026-07-24T09:13:11+00:00",
+    "elapsed_seconds": 118.80726395399995,
+    "filesize_bytes": 1807784328,
+    "sha256": "b91e430efe6aaa6c22dd1e67ea4ea9331b946ede76e6fa6bba72aff4b9bffb17"
+  },
+  "inspected_at_utc": "2026-07-24T09:13:25+00:00",
+  "layers": [
+    "decontXcounts",
+    "scale_data"
+  ],
+  "obs_columns": [
+    "donor_id",
+    "tissue_in_publication",
+    "anatomical_position",
+    "method",
+    "cdna_plate",
+    "library_plate",
+    "notes",
+    "cdna_well",
+    "assay_ontology_term_id",
+    "sample_id",
+    "replicate",
+    "10X_run",
+    "ambient_removal",
+    "donor_method",
+    "donor_assay",
+    "donor_tissue",
+    "donor_tissue_assay",
+    "cell_type_ontology_term_id",
+    "compartment",
+    "broad_cell_class",
+    "free_annotation",
+    "manually_annotated",
+    "published_2022",
+    "n_genes_by_counts",
+    "total_counts",
+    "total_counts_mt",
+    "pct_counts_mt",
+    "total_counts_ercc",
+    "pct_counts_ercc",
+    "_scvi_batch",
+    "_scvi_labels",
+    "scvi_leiden_donorassay_full",
+    "ethnicity_original",
+    "scvi_leiden_res05_tissue",
+    "sample_number",
+    "suspension_type",
+    "tissue_type",
+    "disease_ontology_term_id",
+    "is_primary_data",
+    "tissue_ontology_term_id",
+    "sex_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 40350,
+        "Smart-seq2": 1686
+      },
+      "unique_count": 2
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0008931": 1686,
+        "EFO:0009922": 40350
+      },
+      "unique_count": 2
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 773,
+        "BEST4+ enterocyte": 880,
+        "CD4-positive, alpha-beta T cell": 5155,
+        "CD8-positive, alpha-beta T cell": 3472,
+        "activated CD4-positive, alpha-beta T cell": 570,
+        "activated CD8-positive, alpha-beta T cell": 1147,
+        "endothelial cell of arteriole": 132,
+        "endothelial cell of lymphatic vessel": 73,
+        "endothelial cell of venule": 52,
+        "enterocyte of epithelium proper of duodenum": 13495,
+        "enterocyte of epithelium proper of ileum": 6477,
+        "enterocyte of epithelium proper of jejunum": 405,
+        "enterocyte of epithelium proper of small intestine": 1415,
+        "enteroendocrine cell of small intestine": 264,
+        "enteroglial cell": 142,
+        "fibroblast": 493,
+        "gamma-delta T cell": 121,
+        "innate lymphoid cell": 34,
+        "intestinal crypt stem cell of small intestine": 587,
+        "intestinal tuft cell": 448,
+        "macrophage": 366,
+        "mast cell": 250,
+        "monocyte": 78,
+        "myeloid dendritic cell": 11,
+        "myofibroblast cell": 51,
+        "naive thymus-derived CD4-positive, alpha-beta T cell": 115,
+        "natural killer cell": 161,
+        "neutrophil": 77,
+        "paneth cell of epithelium of small intestine": 1853,
+        "pericyte": 24,
+        "plasma cell": 822,
+        "regulatory T cell": 15,
+        "small intestine goblet cell": 2044,
+        "transit amplifying cell of small intestine": 34
+      },
+      "unique_count": 34
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000057": 493,
+        "CL:0000097": 250,
+        "CL:0000186": 51,
+        "CL:0000235": 366,
+        "CL:0000236": 773,
+        "CL:0000576": 78,
+        "CL:0000623": 161,
+        "CL:0000624": 5155,
+        "CL:0000625": 3472,
+        "CL:0000669": 24,
+        "CL:0000775": 77,
+        "CL:0000782": 11,
+        "CL:0000786": 822,
+        "CL:0000798": 121,
+        "CL:0000815": 15,
+        "CL:0000895": 115,
+        "CL:0000896": 570,
+        "CL:0000906": 1147,
+        "CL:0001065": 34,
+        "CL:0002138": 73,
+        "CL:0009006": 264,
+        "CL:0009012": 34,
+        "CL:0009017": 587,
+        "CL:0019032": 448,
+        "CL:1000339": 1415,
+        "CL:1000340": 13495,
+        "CL:1000341": 405,
+        "CL:1000342": 6477,
+        "CL:1000343": 1853,
+        "CL:1000412": 132,
+        "CL:1000414": 52,
+        "CL:1000495": 2044,
+        "CL:4030026": 880,
+        "CL:4040002": 142
+      },
+      "unique_count": 34
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "37-year-old stage": 9715,
+        "56-year-old stage": 9766,
+        "59-year-old stage": 10981,
+        "60-year-old stage": 6353,
+        "61-year-old stage": 5221
+      },
+      "unique_count": 5
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 42036
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14": 10981,
+        "TSP2": 5221,
+        "TSP25": 6353,
+        "TSP26": 9715,
+        "TSP27": 9766
+      },
+      "unique_count": 5
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "False": 42036
+      },
+      "unique_count": 1
+    },
+    "sample_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14_SI_Distal_10X_1_1": 4584,
+        "TSP14_SI_Proximal_10X_1_1": 5284,
+        "TSP14_Small_Intestine_Distal_SS2_B115079_D101530_Epithelial": 277,
+        "TSP14_Small_Intestine_Distal_SS2_B133709_B007286_Endothelial": 104,
+        "TSP14_Small_Intestine_Distal_SS2_B133709_B007286_Stromal": 98,
+        "TSP14_Small_Intestine_Distal_SS2_B133803_B007285_Immune": 155,
+        "TSP14_Small_Intestine_Proximal_SS2_B115060_B003814_Endothelial": 112,
+        "TSP14_Small_Intestine_Proximal_SS2_B115060_B003814_Stromal": 131,
+        "TSP14_Small_Intestine_Proximal_SS2_B115068_D101529_Immune": 236,
+        "TSP25_SI_Duodenum_10X_1_1": 3165,
+        "TSP25_SI_Ileum_10X_1_1": 3188,
+        "TSP26_SI_Duodenum_10X3primev31_1_1": 6136,
+        "TSP26_SI_Ileum_10X3primev31_1_1": 3579,
+        "TSP27_SI_Duodenum_10X3primev31_1_1": 6048,
+        "TSP27_SI_Ileum_10X3primev31_1_1": 3718,
+        "TSP2_SI_DuodenumProximal_10X_1_1": 4028,
+        "TSP2_SI_JejunumDistal_10X_1_1": 620,
+        "TSP2_Small_Intestine_Distal_SS2_B113712_B134443_Immune": 12,
+        "TSP2_Small_Intestine_Distal_SS2_B114584_B133323_Epithelial": 149,
+        "TSP2_Small_Intestine_Distal_SS2_B114588_B104863_Endothelial": 40,
+        "TSP2_Small_Intestine_Distal_SS2_B114588_B104863_Stromal": 77,
+        "TSP2_Small_Intestine_Proximal_SS2_B113697_B104864_Epithelial": 181,
+        "TSP2_Small_Intestine_Proximal_SS2_B113702_B104867_Immune": 11,
+        "TSP2_Small_Intestine_Proximal_SS2_B113716_B104866_Endothelial": 46,
+        "TSP2_Small_Intestine_Proximal_SS2_B113716_B104866_Stromal": 57
+      },
+      "unique_count": 25
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 24702,
+        "male": 17334
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 42036
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "duodenum": 19377,
+        "ileum": 10485,
+        "jejunum": 620,
+        "small intestine": 11554
+      },
+      "unique_count": 4
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0002108": 11554,
+        "UBERON:0002114": 19377,
+        "UBERON:0002115": 620,
+        "UBERON:0002116": 10485
+      },
+      "unique_count": 4
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_scvi",
+    "X_tissue_uncorrected_umap",
+    "X_umap",
+    "X_umap_scvi_full_donorassay",
+    "X_umap_tissue_scvi_donorassay",
+    "X_uncorrected_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 60606,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      42036,
+      60606
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 2431203,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 27203820.0,
+    "row_sum_median": 1621630.5,
+    "row_sum_min": 8267.0,
+    "sample_rows": 1000,
+    "value_max": 3180723.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    42036,
+    60606
+  ],
+  "var_columns": [
+    "ensembl_id",
+    "genome",
+    "mt",
+    "ercc",
+    "n_cells_by_counts",
+    "mean_counts",
+    "pct_dropout_by_counts",
+    "total_counts",
+    "mean",
+    "std",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      42036,
+      60606
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 2431203,
+    "noninteger_fraction": 0.9999991773619891,
+    "row_sum_max": 3388.6142578125,
+    "row_sum_median": 1426.040771484375,
+    "row_sum_min": 115.3963394165039,
+    "sample_rows": 1000,
+    "value_max": 8.778185844421387,
+    "value_min": 0.000367141590686515
+  }
+}

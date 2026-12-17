@@ -1,0 +1,87 @@
+benchmark_key	fold_id	pipeline_split_id	confirmatory_included	query_unit_id	source_cluster_id	source_family	stratum	fit_cell_count	query_cell_count
+bone_marrow	lodo-a1b3a7d663b6065a	donor-ce660a3ca1b7	True	1-M-62	TabulaMurisSenis::1-M-62	Tabula Muris Senis	1_month	38736	1484
+bone_marrow	lodo-96a6592f37d90169	donor-706670af881c	True	1-M-63	TabulaMurisSenis::1-M-63	Tabula Muris Senis	1_month	38677	1543
+bone_marrow	lodo-bcdcf339fbdade5a	donor-9be392535dab	True	18-F-50	TabulaMurisSenis::18-F-50	Tabula Muris Senis	18_month	38852	1368
+bone_marrow	lodo-4119ee89c83a4bfb	donor-3d817c8e69ff	True	18-F-51	TabulaMurisSenis::18-F-51	Tabula Muris Senis	18_month	38587	1633
+bone_marrow	lodo-2652a1e4b561ded3	donor-00b946618314	True	18-M-52	TabulaMurisSenis::18-M-52	Tabula Muris Senis	18_month	37570	2650
+bone_marrow	lodo-354f1b6662c3619b	donor-581c25f7af59	True	18-M-53	TabulaMurisSenis::18-M-53	Tabula Muris Senis	18_month	39159	1061
+bone_marrow	lodo-5383c7b9daa664a7	donor-8a2fd1e4a737	True	21-F-54	TabulaMurisSenis::21-F-54	Tabula Muris Senis	21_month	37579	2641
+bone_marrow	lodo-785bfdb42c957d8e	donor-d98f2491dd4d	True	21-F-55	TabulaMurisSenis::21-F-55	Tabula Muris Senis	21_month	37645	2575
+bone_marrow	lodo-2a3085b77e04a6d4	donor-9f76ef9fb32a	True	24-M-58	TabulaMurisSenis::24-M-58	Tabula Muris Senis	24_month	37912	2308
+bone_marrow	lodo-9cdaa3f6823dbce9	donor-866f78aa06cf	True	24-M-59	TabulaMurisSenis::24-M-59	Tabula Muris Senis	24_month	38691	1529
+bone_marrow	lodo-a1945968b17dd3ed	donor-042cf326450e	True	24-M-60	TabulaMurisSenis::24-M-60	Tabula Muris Senis	24_month	37740	2480
+bone_marrow	lodo-55935cb32510f14e	donor-6d6588288a55	True	24-M-61	TabulaMurisSenis::24-M-61	Tabula Muris Senis	24_month	38258	1962
+bone_marrow	lodo-e1850ba0fe633c00	donor-398463ce5806	True	3-F-56	TabulaMurisSenis::3-F-56	Tabula Muris Senis	3_month	38575	1645
+bone_marrow	lodo-09c6a64884c772ac	donor-27e81cc35dd1	True	3-F-57	TabulaMurisSenis::3-F-57	Tabula Muris Senis	3_month	38375	1845
+bone_marrow	lodo-f28f1a76d65db956	donor-1e417d807c0f	True	30-M-2	TabulaMurisSenis::30-M-2	Tabula Muris Senis	30_month	32896	7324
+bone_marrow	lodo-bb129d226f2f8e2f	donor-083851f40a59	True	30-M-3	TabulaMurisSenis::30-M-3	Tabula Muris Senis	30_month	37054	3166
+bone_marrow	lodo-fd1349bca347d669	donor-f8dfadd88ec2	True	30-M-5	TabulaMurisSenis::30-M-5	Tabula Muris Senis	30_month	37214	3006
+heart_dev	lodo-3a1b8019bab225e5	donor-e79b18fc5705	True	HeartMat_E14.5_r1	FeulnerHeart::HeartMat_E14.5_r1	Feulner heart	E14.5	47593	2176
+heart_dev	lodo-88441a99994c2085	donor-7d04058726f5	True	HeartMat_E14.5_r2	FeulnerHeart::HeartMat_E14.5_r2	Feulner heart	E14.5	47208	2561
+heart_dev	lodo-30ce09dd152d7545	donor-f08704458b5d	True	HeartMat_E14.5_r3	FeulnerHeart::HeartMat_E14.5_r3	Feulner heart	E14.5	47901	1868
+heart_dev	lodo-f7985d4a03ae236f	donor-fabe91c5e47d	True	HeartMat_E14.5_r4	FeulnerHeart::HeartMat_E14.5_r4	Feulner heart	E14.5	49435	334
+heart_dev	lodo-c720e5e710d687c0	donor-4aba041ee1d0	True	HeartMat_E14.5_r5	FeulnerHeart::HeartMat_E14.5_r5	Feulner heart	E14.5	48779	990
+heart_dev	lodo-70d846653b4c2d00	donor-d4265bf4f263	True	HeartMat_E14.5_r6	FeulnerHeart::HeartMat_E14.5_r6	Feulner heart	E14.5	48809	960
+heart_dev	lodo-b9d053a2824b5bbb	donor-170f9724a980	True	HeartMat_E16.5_r1	FeulnerHeart::HeartMat_E16.5_r1	Feulner heart	E16.5	48381	1388
+heart_dev	lodo-c716b4dabfcaea8a	donor-3faf312dd0be	True	HeartMat_E16.5_r2	FeulnerHeart::HeartMat_E16.5_r2	Feulner heart	E16.5	49001	768
+heart_dev	lodo-cd7cc80e5e3e6358	donor-3edaefbd21a0	True	HeartMat_E16.5_r3	FeulnerHeart::HeartMat_E16.5_r3	Feulner heart	E16.5	48321	1448
+heart_dev	lodo-036ebf3c5cb1ba6c	donor-8e8855b95376	True	HeartMat_E16.5_r4	FeulnerHeart::HeartMat_E16.5_r4	Feulner heart	E16.5	47778	1991
+heart_dev	lodo-b0cd38133139ab2b	donor-2c7add939712	True	HeartMat_E16.5_r5	FeulnerHeart::HeartMat_E16.5_r5	Feulner heart	E16.5	48519	1250
+heart_dev	lodo-6a0044839f52413b	donor-e6639a00e674	True	HeartMat_E16.5_r6	FeulnerHeart::HeartMat_E16.5_r6	Feulner heart	E16.5	48218	1551
+heart_dev	lodo-27179e32f876bb4f	donor-cbc1e8f57895	True	HeartMat_E18.5_r1	FeulnerHeart::HeartMat_E18.5_r1	Feulner heart	E18.5	48815	954
+heart_dev	lodo-887c3b1f401c3487	donor-e1b424a8be1f	True	HeartMat_E18.5_r2	FeulnerHeart::HeartMat_E18.5_r2	Feulner heart	E18.5	48747	1022
+heart_dev	lodo-8b78de70680e2e38	donor-f29bed682edc	True	HeartMat_E18.5_r3	FeulnerHeart::HeartMat_E18.5_r3	Feulner heart	E18.5	48436	1333
+heart_dev	lodo-e85d2ec871e1b797	donor-0d961056da11	True	HeartMat_E18.5_r4	FeulnerHeart::HeartMat_E18.5_r4	Feulner heart	E18.5	49058	711
+heart_dev	lodo-2a8f60367ed1c9d7	donor-1ee12ac94bc4	True	HeartMat_E18.5_r5	FeulnerHeart::HeartMat_E18.5_r5	Feulner heart	E18.5	48872	897
+heart_dev	lodo-7b89ee2bd8da6708	donor-cde4c25ad981	True	HeartMat_E18.5_r6	FeulnerHeart::HeartMat_E18.5_r6	Feulner heart	E18.5	48628	1141
+heart_dev	lodo-47506ef09e36a6b2	donor-6a0f911d91b6	True	HeartMat_P0_r1	FeulnerHeart::HeartMat_P0_r1	Feulner heart	P0	47990	1779
+heart_dev	lodo-e56e8e5c056357a2	donor-37ab82874d54	True	HeartMat_P0_r2	FeulnerHeart::HeartMat_P0_r2	Feulner heart	P0	48299	1470
+heart_dev	lodo-cc3bd62a80b8a2de	donor-55a7de390e31	True	HeartMat_P0_r3	FeulnerHeart::HeartMat_P0_r3	Feulner heart	P0	48997	772
+heart_dev	lodo-850a5d71c303e32c	donor-8e5d93a6adaa	True	HeartMat_P0_r4	FeulnerHeart::HeartMat_P0_r4	Feulner heart	P0	47904	1865
+heart_dev	lodo-635e097b7e815b4d	donor-173ce73cf425	True	HeartMat_P0_r5	FeulnerHeart::HeartMat_P0_r5	Feulner heart	P0	48171	1598
+heart_dev	lodo-74d5af102b87db1a	donor-4e5b9dc87634	True	HeartMat_P0_r6	FeulnerHeart::HeartMat_P0_r6	Feulner heart	P0	48040	1729
+heart_dev	lodo-ee67680892734d27	donor-4054c8762646	True	HeartMat_P4_r1	FeulnerHeart::HeartMat_P4_r1	Feulner heart	P4	48900	869
+heart_dev	lodo-71b5dc835f8b30a0	donor-a1ba62adde3e	True	HeartMat_P4_r2	FeulnerHeart::HeartMat_P4_r2	Feulner heart	P4	48040	1729
+heart_dev	lodo-f34843bf1eab5299	donor-16aa8e308a74	True	HeartMat_P4_r3	FeulnerHeart::HeartMat_P4_r3	Feulner heart	P4	48330	1439
+heart_dev	lodo-2a2caa75ee117886	donor-d2293601e10f	True	HeartMat_P4_r4	FeulnerHeart::HeartMat_P4_r4	Feulner heart	P4	48327	1442
+heart_dev	lodo-465c440900013977	donor-fb25a672e55d	True	HeartMat_P4_r5	FeulnerHeart::HeartMat_P4_r5	Feulner heart	P4	48348	1421
+heart_dev	lodo-20482446d4f3ec82	donor-8d7c0e4104f4	True	HeartMat_P4_r6	FeulnerHeart::HeartMat_P4_r6	Feulner heart	P4	47747	2022
+heart_dev	lodo-cf25c4639555249f	donor-a392f0f1a9b6	True	HeartMat_P7_r1	FeulnerHeart::HeartMat_P7_r1	Feulner heart	P7	47999	1770
+heart_dev	lodo-ac7126b6f209748d	donor-3affec202838	True	HeartMat_P7_r2	FeulnerHeart::HeartMat_P7_r2	Feulner heart	P7	48501	1268
+heart_dev	lodo-b83584032a381f17	donor-c815adc4d72e	True	HeartMat_P7_r3	FeulnerHeart::HeartMat_P7_r3	Feulner heart	P7	48871	898
+heart_dev	lodo-5c6f5e3dc73e0e29	donor-756702f138b4	True	HeartMat_P7_r4	FeulnerHeart::HeartMat_P7_r4	Feulner heart	P7	48084	1685
+heart_dev	lodo-1a70a1b47d74b8a3	donor-e56f3921e485	True	HeartMat_P7_r5	FeulnerHeart::HeartMat_P7_r5	Feulner heart	P7	48653	1116
+heart_dev	lodo-63d55a444d551d3f	donor-1e6810bb4ebc	True	HeartMat_P7_r6	FeulnerHeart::HeartMat_P7_r6	Feulner heart	P7	48215	1554
+intestine	lodo-66bb9aaf795c6f8e	donor-69846fe1cabf	True	TSP14	TabulaSapiens::TSP14	Tabula Sapiens	__all__	51208	20912
+intestine	lodo-20e8f0325fc60126	donor-55d77f1c4a1e	True	TSP2	TabulaSapiens::TSP2	Tabula Sapiens	__all__	61977	10143
+intestine	lodo-fc99668cf48a3144	donor-4937d8f1e396	True	TSP25	TabulaSapiens::TSP25	Tabula Sapiens	__all__	64273	7847
+intestine	lodo-6b25951644e75e96	donor-224e40496414	True	TSP26	TabulaSapiens::TSP26	Tabula Sapiens	__all__	58583	13537
+intestine	lodo-bed88cd1f1efc40b	donor-b94c7d46a394	True	TSP27	TabulaSapiens::TSP27	Tabula Sapiens	__all__	52439	19681
+lung	lodo-30e8a248ce9bcf81	donor-9ab836fc4e62	True	TSP1	TabulaSapiens::TSP1	Tabula Sapiens	__all__	49363	16484
+lung	lodo-1ad9e83e82d0acb3	donor-69846fe1cabf	True	TSP14	TabulaSapiens::TSP14	Tabula Sapiens	__all__	52848	12999
+lung	lodo-945b09acf39914bf	donor-55d77f1c4a1e	True	TSP2	TabulaSapiens::TSP2	Tabula Sapiens	__all__	41199	24648
+lung	lodo-ee87d22362bfac4f	donor-4937d8f1e396	True	TSP25	TabulaSapiens::TSP25	Tabula Sapiens	__all__	54131	11716
+retina	lodo-3190a058dc7df462	donor-51b39c4a3104	True	donor_5_GSE169047	RetinaGSE169047::donor_5_GSE169047	Human photoreceptor cells from different macular subregions have distinct transcriptional profiles	__all__	23788	10535
+retina	lodo-cb0e1ce3edcbb1f6	donor-45c6b26e86a5	True	donor_6_GSE169047	RetinaGSE169047::donor_6_GSE169047	Human photoreceptor cells from different macular subregions have distinct transcriptional profiles	__all__	21853	12470
+retina	lodo-8e0bc674c4cba501	donor-0db1db5b5050	True	donor_7_GSE169047	RetinaGSE169047::donor_7_GSE169047	Human photoreceptor cells from different macular subregions have distinct transcriptional profiles	__all__	30401	3922
+retina	lodo-5bddd47ba9322710	donor-734e916ceb72	True	donor_8_GSE169047	RetinaGSE169047::donor_8_GSE169047	Human photoreceptor cells from different macular subregions have distinct transcriptional profiles	__all__	26927	7396
+salivary	lodo-c867fae0e9eaa9f8	donor-69846fe1cabf	True	TSP14	TabulaSapiens::TSP14	Tabula Sapiens	__all__	20888	18933
+salivary	lodo-13c174790e5d0c54	donor-3a33ca8c2d62	True	TSP21	TabulaSapiens::TSP21	Tabula Sapiens	__all__	35967	3854
+salivary	lodo-b1d6f9af1003e01e	donor-4937d8f1e396	True	TSP25	TabulaSapiens::TSP25	Tabula Sapiens	__all__	32114	7707
+salivary	lodo-7bbc0afb450c88d6	donor-c906f51e9d5f	True	TSP7	TabulaSapiens::TSP7	Tabula Sapiens	__all__	30494	9327
+spleen	lodo-6ba7118a35ef5708	donor-69846fe1cabf	True	TSP14	TabulaSapiens::TSP14	Tabula Sapiens	__all__	48985	21463
+spleen	lodo-39d128759574d932	donor-55d77f1c4a1e	True	TSP2	TabulaSapiens::TSP2	Tabula Sapiens	__all__	61500	8948
+spleen	lodo-1f59aa004f546120	donor-3a33ca8c2d62	True	TSP21	TabulaSapiens::TSP21	Tabula Sapiens	__all__	56969	13479
+spleen	lodo-de343b7b3b73f97e	donor-4937d8f1e396	True	TSP25	TabulaSapiens::TSP25	Tabula Sapiens	__all__	66343	4105
+spleen	lodo-5e16847eae573aec	donor-b94c7d46a394	True	TSP27	TabulaSapiens::TSP27	Tabula Sapiens	__all__	57342	13106
+spleen	lodo-65dc76279d6ff836	donor-c906f51e9d5f	True	TSP7	TabulaSapiens::TSP7	Tabula Sapiens	__all__	61101	9347
+thymus	lodo-bd99973bba9f80dd	donor-69846fe1cabf	True	TSP14	TabulaSapiens::TSP14	Tabula Sapiens	__all__	22840	19889
+thymus	lodo-7f5f241051ff8235	donor-55d77f1c4a1e	True	TSP2	TabulaSapiens::TSP2	Tabula Sapiens	__all__	29822	12907
+thymus	lodo-48ff66912218490a	donor-3a33ca8c2d62	False	TSP21	TabulaSapiens::TSP21	Tabula Sapiens	__all__	38182	4547
+thymus	lodo-41a7373ce9e12788	donor-4937d8f1e396	True	TSP25	TabulaSapiens::TSP25	Tabula Sapiens	__all__	39756	2973
+thymus	lodo-610b066e226ac594	donor-b94c7d46a394	True	TSP27	TabulaSapiens::TSP27	Tabula Sapiens	__all__	40316	2413
+vasculature	lodo-5895d55a133ad68b	donor-69846fe1cabf	True	TSP14	TabulaSapiens::TSP14	Tabula Sapiens	__all__	32873	9777
+vasculature	lodo-fa82c03585f61111	donor-55d77f1c4a1e	True	TSP2	TabulaSapiens::TSP2	Tabula Sapiens	__all__	33346	9304
+vasculature	lodo-603c1ebfab32fbca	donor-3a33ca8c2d62	True	TSP21	TabulaSapiens::TSP21	Tabula Sapiens	__all__	32891	9759
+vasculature	lodo-9c3925120114e0c8	donor-4937d8f1e396	True	TSP25	TabulaSapiens::TSP25	Tabula Sapiens	__all__	28909	13741
+vasculature	lodo-6f2fc9f4321e6a21	donor-b94c7d46a394	True	TSP27	TabulaSapiens::TSP27	Tabula Sapiens	__all__	42581	69

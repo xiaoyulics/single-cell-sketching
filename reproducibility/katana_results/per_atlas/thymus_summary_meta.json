@@ -1,0 +1,18 @@
+{
+  "dataset": "thymus",
+  "n_cells": 42720,
+  "n_features_total": 60606,
+  "n_types": 30,
+  "n_rare_2pct": 19,
+  "n_rare_05pct": 10,
+  "n_donors": 5,
+  "discreteness_silhouette": 0.08590405950435083,
+  "full_kmeans_ari_seed0": 0.39208161734935476,
+  "full_kmeans_ari_mean6": 0.41038023234733734,
+  "full_kmeans_ari_sd6": 0.028476632122429166,
+  "full_kmeans_ami_mean6": 0.7061359002489009,
+  "deff_median_ridge": 27.218884805742015,
+  "max_leverage_mult": 16.823012242053647,
+  "top1pct_leverage_share": 0.09682956720382233,
+  "top3_abundant_mass_share": 0.37806647940074906
+}

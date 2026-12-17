@@ -1,0 +1,348 @@
+{
+  "benchmark_key": "intestine",
+  "dataset_id": "7357cee7-9f7f-4ab0-8cec-90de8f047e38",
+  "dataset_version_id": "81781bd2-7a71-43a8-ab31-2a9009c1aea6",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/81781bd2-7a71-43a8-ab31-2a9009c1aea6.h5ad",
+    "benchmark_key": "intestine",
+    "dataset_id": "7357cee7-9f7f-4ab0-8cec-90de8f047e38",
+    "dataset_version_id": "81781bd2-7a71-43a8-ab31-2a9009c1aea6",
+    "downloaded_at_utc": "2026-07-24T09:10:49+00:00",
+    "elapsed_seconds": 70.6081145,
+    "filesize_bytes": 1021953432,
+    "sha256": "b414f91beaf3698cc07e6f086b8157b6ecc209da27a52e582e986f639ed9ca95"
+  },
+  "inspected_at_utc": "2026-07-24T09:10:59+00:00",
+  "layers": [
+    "decontXcounts",
+    "scale_data"
+  ],
+  "obs_columns": [
+    "donor_id",
+    "tissue_in_publication",
+    "anatomical_position",
+    "method",
+    "cdna_plate",
+    "library_plate",
+    "notes",
+    "cdna_well",
+    "assay_ontology_term_id",
+    "sample_id",
+    "replicate",
+    "10X_run",
+    "ambient_removal",
+    "donor_method",
+    "donor_assay",
+    "donor_tissue",
+    "donor_tissue_assay",
+    "cell_type_ontology_term_id",
+    "compartment",
+    "broad_cell_class",
+    "free_annotation",
+    "manually_annotated",
+    "published_2022",
+    "n_genes_by_counts",
+    "total_counts",
+    "total_counts_mt",
+    "pct_counts_mt",
+    "total_counts_ercc",
+    "pct_counts_ercc",
+    "_scvi_batch",
+    "_scvi_labels",
+    "scvi_leiden_donorassay_full",
+    "ethnicity_original",
+    "scvi_leiden_res05_tissue",
+    "sample_number",
+    "suspension_type",
+    "tissue_type",
+    "disease_ontology_term_id",
+    "is_primary_data",
+    "tissue_ontology_term_id",
+    "sex_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 28370,
+        "Smart-seq2": 1714
+      },
+      "unique_count": 2
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0008931": 1714,
+        "EFO:0009922": 28370
+      },
+      "unique_count": 2
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 2069,
+        "BEST4+ enterocyte": 1090,
+        "CD4-positive, alpha-beta T cell": 4240,
+        "CD8-positive, alpha-beta T cell": 2962,
+        "colon endothelial cell": 348,
+        "colon macrophage": 328,
+        "enterochromaffin-like cell": 27,
+        "enterocyte of epithelium of large intestine": 4567,
+        "enteroglial cell": 848,
+        "fibroblast": 2597,
+        "gamma-delta T cell": 1856,
+        "innate lymphoid cell": 13,
+        "intestinal crypt stem cell of colon": 1732,
+        "large intestine goblet cell": 1557,
+        "mast cell": 393,
+        "mature NK T cell": 47,
+        "monocyte": 66,
+        "myeloid dendritic cell": 40,
+        "myeloid leukocyte": 354,
+        "myofibroblast cell": 82,
+        "naive thymus-derived CD4-positive, alpha-beta T cell": 228,
+        "natural killer cell": 14,
+        "neutrophil": 9,
+        "paneth cell of colon": 217,
+        "plasma cell": 3308,
+        "regulatory T cell": 633,
+        "transit amplifying cell of colon": 237,
+        "tuft cell of colon": 178,
+        "type L enteroendocrine cell": 44
+      },
+      "unique_count": 29
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000057": 2597,
+        "CL:0000097": 393,
+        "CL:0000186": 82,
+        "CL:0000236": 2069,
+        "CL:0000504": 27,
+        "CL:0000576": 66,
+        "CL:0000623": 14,
+        "CL:0000624": 4240,
+        "CL:0000625": 2962,
+        "CL:0000766": 354,
+        "CL:0000775": 9,
+        "CL:0000782": 40,
+        "CL:0000786": 3308,
+        "CL:0000798": 1856,
+        "CL:0000814": 47,
+        "CL:0000815": 633,
+        "CL:0000895": 228,
+        "CL:0001065": 13,
+        "CL:0002071": 4567,
+        "CL:0002279": 44,
+        "CL:0009009": 217,
+        "CL:0009011": 237,
+        "CL:0009038": 328,
+        "CL:0009041": 178,
+        "CL:0009043": 1732,
+        "CL:1000320": 1557,
+        "CL:1001572": 348,
+        "CL:4030026": 1090,
+        "CL:4040002": 848
+      },
+      "unique_count": 29
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "37-year-old stage": 3822,
+        "56-year-old stage": 9915,
+        "59-year-old stage": 9931,
+        "60-year-old stage": 1494,
+        "61-year-old stage": 4922
+      },
+      "unique_count": 5
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 30084
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14": 9931,
+        "TSP2": 4922,
+        "TSP25": 1494,
+        "TSP26": 3822,
+        "TSP27": 9915
+      },
+      "unique_count": 5
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "False": 30084
+      },
+      "unique_count": 1
+    },
+    "sample_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14_LI_Distal_10X_1_1": 5735,
+        "TSP14_LI_Proximal_10X_1_1": 2938,
+        "TSP14_Large_Intestine_Distal_SS2_B134545_B002622_Epithelial": 200,
+        "TSP14_Large_Intestine_Distal_SS2_B134546_D101531_Immune": 185,
+        "TSP14_Large_Intestine_Distal_SS2_B134608_D101534_Endothelial": 95,
+        "TSP14_Large_Intestine_Distal_SS2_B134608_D101534_Stromal": 117,
+        "TSP14_Large_Intestine_Proximal_SS2_B134540_B002625_Immune": 185,
+        "TSP14_Large_Intestine_Proximal_SS2_B134547_D101532_Epithelial": 233,
+        "TSP14_Large_Intestine_Proximal_SS2_B134548_D101533_Endothelial": 144,
+        "TSP14_Large_Intestine_Proximal_SS2_B134548_D101533_Stromal": 99,
+        "TSP25_LI_ColonAscending_10X_1_1": 622,
+        "TSP25_LI_ColonSigmoid_10X_1_1": 872,
+        "TSP26_LI_ColonAscending_10X3primev31_1_1": 1526,
+        "TSP26_LI_ColonSigmoid_10X3primev31_1_1": 2296,
+        "TSP27_LI_ColonAscending_10X3primev31_1_1": 6567,
+        "TSP27_LI_ColonSigmoid_10X3primev31_1_1": 3348,
+        "TSP2_LI_AscendingProximal_10X_1_1": 1949,
+        "TSP2_LI_SigmoidDistal_10X_1_1": 2517,
+        "TSP2_Large_Intestine_Distal_SS2_B113713_B133047_Immune": 110,
+        "TSP2_Large_Intestine_Distal_SS2_B113715_B134455_Endothelial": 75,
+        "TSP2_Large_Intestine_Distal_SS2_B113715_B134455_Stromal": 42,
+        "TSP2_Large_Intestine_Proximal_SS2_B107308_B134451_Immune": 35,
+        "TSP2_Large_Intestine_Proximal_SS2_B114586_B134454_Epithelial": 119,
+        "TSP2_Large_Intestine_Proximal_SS2_B114618_B134450_Endothelial": 23,
+        "TSP2_Large_Intestine_Proximal_SS2_B114618_B134450_Stromal": 52
+      },
+      "unique_count": 25
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 18659,
+        "male": 11425
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 30084
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "ascending colon": 10664,
+        "large intestine": 10387,
+        "sigmoid colon": 9033
+      },
+      "unique_count": 3
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0000059": 10387,
+        "UBERON:0001156": 10664,
+        "UBERON:0001159": 9033
+      },
+      "unique_count": 3
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_scvi",
+    "X_tissue_uncorrected_umap",
+    "X_umap",
+    "X_umap_scvi_full_donorassay",
+    "X_umap_tissue_scvi_donorassay",
+    "X_uncorrected_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 60606,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      30084,
+      60606
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1815467,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 8098127.0,
+    "row_sum_median": 1209535.5,
+    "row_sum_min": 9256.0,
+    "sample_rows": 1000,
+    "value_max": 2149070.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    30084,
+    60606
+  ],
+  "var_columns": [
+    "ensembl_id",
+    "genome",
+    "mt",
+    "ercc",
+    "n_cells_by_counts",
+    "mean_counts",
+    "pct_dropout_by_counts",
+    "total_counts",
+    "mean",
+    "std",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      30084,
+      60606
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1815467,
+    "noninteger_fraction": 0.9999983475326183,
+    "row_sum_max": 3590.935546875,
+    "row_sum_median": 1259.6240234375,
+    "row_sum_min": 122.55219268798828,
+    "sample_rows": 1000,
+    "value_max": 8.95163345336914,
+    "value_min": 0.0012340049725025892
+  }
+}

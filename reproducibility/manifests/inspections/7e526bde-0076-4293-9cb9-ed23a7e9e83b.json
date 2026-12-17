@@ -1,0 +1,258 @@
+{
+  "benchmark_key": "spleen",
+  "dataset_id": "644a578d-ffdc-446b-9679-e7ab4c919c13",
+  "dataset_version_id": "7e526bde-0076-4293-9cb9-ed23a7e9e83b",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/7e526bde-0076-4293-9cb9-ed23a7e9e83b.h5ad",
+    "benchmark_key": "spleen",
+    "dataset_id": "644a578d-ffdc-446b-9679-e7ab4c919c13",
+    "dataset_version_id": "7e526bde-0076-4293-9cb9-ed23a7e9e83b",
+    "downloaded_at_utc": "2026-07-24T09:38:22+00:00",
+    "elapsed_seconds": 10.91670933,
+    "filesize_bytes": 435100205,
+    "sha256": "d9114afabedd226d0d03a8b91a5c4bf7e807955516b5101b03ff2406bd392445"
+  },
+  "inspected_at_utc": "2026-07-24T09:38:22+00:00",
+  "layers": [],
+  "obs_columns": [
+    "donor_id",
+    "Time",
+    "donor_time",
+    "organ",
+    "sample",
+    "n_genes",
+    "percent_mito",
+    "n_counts",
+    "leiden",
+    "assay_ontology_term_id",
+    "cell_type_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "disease_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "is_primary_data",
+    "sex_ontology_term_id",
+    "tissue_ontology_term_id",
+    "author_cell_type",
+    "suspension_type",
+    "tissue_type",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v2": 94256
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009899": 94256
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 18950,
+        "CD4-positive, CD25-positive, alpha-beta regulatory T cell": 1010,
+        "CD4-positive, alpha-beta T cell": 11081,
+        "CD8-alpha alpha positive, gamma-delta intraepithelial T cell": 1620,
+        "CD8-positive, alpha-beta T cell": 3510,
+        "IgG plasma cell": 1799,
+        "IgM plasma cell": 2488,
+        "T cell": 319,
+        "T follicular helper cell": 2737,
+        "activated CD8-positive, alpha-beta T cell": 5009,
+        "conventional dendritic cell": 239,
+        "dendritic cell": 1461,
+        "follicular B cell": 16286,
+        "hematopoietic stem cell": 164,
+        "innate lymphoid cell": 566,
+        "lymphocyte": 2207,
+        "macrophage": 1035,
+        "monocyte": 3878,
+        "naive thymus-derived CD4-positive, alpha-beta T cell": 3224,
+        "natural killer cell": 14458,
+        "plasmablast": 1752,
+        "plasmacytoid dendritic cell": 256,
+        "platelet": 79,
+        "unknown": 128
+      },
+      "unique_count": 24
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000037": 164,
+        "CL:0000084": 319,
+        "CL:0000233": 79,
+        "CL:0000235": 1035,
+        "CL:0000236": 18950,
+        "CL:0000451": 1461,
+        "CL:0000542": 2207,
+        "CL:0000576": 3878,
+        "CL:0000623": 14458,
+        "CL:0000624": 11081,
+        "CL:0000625": 3510,
+        "CL:0000784": 256,
+        "CL:0000792": 1010,
+        "CL:0000802": 1620,
+        "CL:0000843": 16286,
+        "CL:0000895": 3224,
+        "CL:0000906": 5009,
+        "CL:0000980": 1752,
+        "CL:0000985": 1799,
+        "CL:0000986": 2488,
+        "CL:0000990": 239,
+        "CL:0001065": 566,
+        "CL:0002038": 2737,
+        "unknown": 128
+      },
+      "unique_count": 24
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "fifth decade stage": 71595,
+        "sixth decade stage": 7340,
+        "third decade stage": 15321
+      },
+      "unique_count": 3
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 94256
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "284C": 7340,
+        "302C": 23758,
+        "325C": 7426,
+        "337C": 15321,
+        "356C": 40411
+      },
+      "unique_count": 5
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 94256
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 63158,
+        "male": 31098
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 94256
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "spleen": 94256
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0002106": 94256
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 21947,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      94256,
+      21947
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1187785,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 18786.0,
+    "row_sum_median": 3248.0,
+    "row_sum_min": 437.0,
+    "sample_rows": 1000,
+    "value_max": 4383.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    94256,
+    21947
+  ],
+  "var_columns": [
+    "n_cells",
+    "gene_symbols",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      94256,
+      21947
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1178307,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 4911.76416015625,
+    "row_sum_median": 1111.6312255859375,
+    "row_sum_min": 256.79510498046875,
+    "sample_rows": 1000,
+    "value_max": 8.344266891479492,
+    "value_min": 0.6931471824645996
+  }
+}

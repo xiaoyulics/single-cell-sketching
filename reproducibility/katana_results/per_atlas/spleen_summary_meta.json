@@ -1,0 +1,18 @@
+{
+  "dataset": "spleen",
+  "n_cells": 70437,
+  "n_features_total": 60606,
+  "n_types": 22,
+  "n_rare_2pct": 12,
+  "n_rare_05pct": 7,
+  "n_donors": 6,
+  "discreteness_silhouette": 0.0679326792523979,
+  "full_kmeans_ari_seed0": 0.45343623872553923,
+  "full_kmeans_ari_mean6": 0.45529633481867476,
+  "full_kmeans_ari_sd6": 0.022914856923381667,
+  "full_kmeans_ami_mean6": 0.6613606693214841,
+  "deff_median_ridge": 28.517123136572987,
+  "max_leverage_mult": 116.91204105582503,
+  "top1pct_leverage_share": 0.08487549487551475,
+  "top3_abundant_mass_share": 0.6011755185484902
+}

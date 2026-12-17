@@ -1,0 +1,18 @@
+{
+  "dataset": "vasculature",
+  "n_cells": 42644,
+  "n_features_total": 60606,
+  "n_types": 23,
+  "n_rare_2pct": 14,
+  "n_rare_05pct": 8,
+  "n_donors": 5,
+  "discreteness_silhouette": 0.11654019185066941,
+  "full_kmeans_ari_seed0": 0.4547396450452909,
+  "full_kmeans_ari_mean6": 0.4606192779083919,
+  "full_kmeans_ari_sd6": 0.017551551833569514,
+  "full_kmeans_ami_mean6": 0.6727425149153591,
+  "deff_median_ridge": 28.413779256357902,
+  "max_leverage_mult": 11.106656031052927,
+  "top1pct_leverage_share": 0.04801203450833462,
+  "top3_abundant_mass_share": 0.6754291342275583
+}

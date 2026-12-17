@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "artifact_role": "post_acquisition_metadata_audit",
+  "benchmark_key": "heart_dev",
+  "candidate_role": "external_query_candidate",
+  "accession": "GSE193346",
+  "subset": "C57BL6",
+  "metadata_filesize_bytes": 3187767,
+  "metadata_sha256": "f3b54cc17337cf6a276dbd3770614cc88e119b77c57444cdadbdef889247d259",
+  "row_count": 25436,
+  "stable_cell_id_ordered_sha256": "083cecb94796d5ddfa2f40b3514c750075f1cca333e5c893b14e9ba2f2c7348d",
+  "stable_cell_ids_unique": true,
+  "stage_counts": {
+    "E10.5": 587,
+    "E11.5": 261,
+    "E12.5": 1693,
+    "E13.5": 6122,
+    "E14.5": 821,
+    "E15.5": 1733,
+    "E16.5": 1098,
+    "E17.5": 1782,
+    "E18.5": 1454,
+    "P1": 3543,
+    "P2": 472,
+    "P3": 849,
+    "P4": 1129,
+    "P5": 658,
+    "P7": 1026,
+    "P8": 1602,
+    "P9": 606
+  },
+  "zone_counts": {
+    "LA": 4868,
+    "LV": 4865,
+    "RA": 6897,
+    "RV": 8806
+  },
+  "stage_zone_strata": 68,
+  "final_label_counts": {
+    "atrial_cm": 5041,
+    "blood": 329,
+    "dendritic_cells": 17,
+    "endocardial_ec": 3853,
+    "epicardial": 1142,
+    "fibroblast-like": 6896,
+    "macrophages": 1163,
+    "neutrophils": 175,
+    "pericytes": 377,
+    "smooth_muscle_cells": 161,
+    "vascular_ec": 1451,
+    "ventricular_cm": 4831
+  },
+  "primary_atlas_exact_overlap": {
+    "stages": [
+      "E14.5",
+      "E16.5",
+      "E18.5",
+      "P4",
+      "P7"
+    ],
+    "cell_counts": {
+      "E14.5": 821,
+      "E16.5": 1098,
+      "E18.5": 1454,
+      "P4": 1129,
+      "P7": 1026
+    },
+    "total_cells": 5528,
+    "absent_primary_stage": "P0"
+  },
+  "source_independence_contract": {
+    "biological_donor_column": null,
+    "independence_claim": "none",
+    "forbidden_surrogates": [
+      "sample",
+      "batch",
+      "name",
+      "id",
+      "stage",
+      "zone"
+    ],
+    "analysis_role": "cross_atlas_descriptive_stress_test"
+  },
+  "derivation": "Counts computed without filtering from the immutable GEO metadata CSV; this is an audit artifact, not a pre-result analysis-plan amendment."
+}

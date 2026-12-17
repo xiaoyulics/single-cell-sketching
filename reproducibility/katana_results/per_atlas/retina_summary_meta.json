@@ -1,0 +1,18 @@
+{
+  "dataset": "retina",
+  "n_cells": 34323,
+  "n_features_total": 32345,
+  "n_types": 12,
+  "n_rare_2pct": 5,
+  "n_rare_05pct": 0,
+  "n_donors": 4,
+  "discreteness_silhouette": 0.20633589772104938,
+  "full_kmeans_ari_seed0": 0.45031999275261253,
+  "full_kmeans_ari_mean6": 0.48347596142884414,
+  "full_kmeans_ari_sd6": 0.04348904108336981,
+  "full_kmeans_ami_mean6": 0.67797381153227,
+  "deff_median_ridge": 28.886468234514577,
+  "max_leverage_mult": 13.77830563445126,
+  "top1pct_leverage_share": 0.07848399088213619,
+  "top3_abundant_mass_share": 0.7309675727646185
+}

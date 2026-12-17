@@ -1,0 +1,320 @@
+{
+  "collection_id": "613f5480-4957-4f80-b804-0e2b85ac454c",
+  "collection_url": "https://cellxgene.cziscience.com/collections/613f5480-4957-4f80-b804-0e2b85ac454c",
+  "collection_version_id": "ce2272eb-3dcc-4571-b7cc-1631a6e7365b",
+  "consortia": [],
+  "contact_email": "gregor.andelfinger.med@ssss.gouv.qc.ca",
+  "contact_name": "Gregor Andelfinger",
+  "created_at": "2026-06-10T05:01:31+00:00",
+  "curator_name": "Corinn Sophia Small",
+  "datasets": [
+    {
+      "assay": [
+        {
+          "label": "Drop-seq",
+          "ontology_term_id": "EFO:0008722"
+        }
+      ],
+      "assets": [
+        {
+          "filesize": 315999000,
+          "filetype": "H5AD",
+          "url": "https://datasets.cellxgene.cziscience.com/287a43aa-a1bd-41bd-925e-0ac43fdb1228.h5ad"
+        }
+      ],
+      "cell_count": 49769,
+      "cell_type": [
+        {
+          "label": "B cell",
+          "ontology_term_id": "CL:0000236"
+        },
+        {
+          "label": "Schwann cell",
+          "ontology_term_id": "CL:0002573"
+        },
+        {
+          "label": "T cell",
+          "ontology_term_id": "CL:0000084"
+        },
+        {
+          "label": "blood vessel endothelial cell",
+          "ontology_term_id": "CL:0000071"
+        },
+        {
+          "label": "chondrocyte",
+          "ontology_term_id": "CL:0000138"
+        },
+        {
+          "label": "endocardial cell",
+          "ontology_term_id": "CL:0002350"
+        },
+        {
+          "label": "endothelial cell of artery",
+          "ontology_term_id": "CL:1000413"
+        },
+        {
+          "label": "endothelial cell of lymphatic vessel",
+          "ontology_term_id": "CL:0002138"
+        },
+        {
+          "label": "fibroblast of cardiac tissue",
+          "ontology_term_id": "CL:0002548"
+        },
+        {
+          "label": "macrophage",
+          "ontology_term_id": "CL:0000235"
+        },
+        {
+          "label": "mast cell",
+          "ontology_term_id": "CL:0000097"
+        },
+        {
+          "label": "melanocyte",
+          "ontology_term_id": "CL:0000148"
+        },
+        {
+          "label": "mesothelial cell of epicardium",
+          "ontology_term_id": "CL:0011019"
+        },
+        {
+          "label": "myocyte of sinoatrial node",
+          "ontology_term_id": "CL:1000409"
+        },
+        {
+          "label": "neuron",
+          "ontology_term_id": "CL:0000540"
+        },
+        {
+          "label": "pericyte",
+          "ontology_term_id": "CL:0000669"
+        },
+        {
+          "label": "regular atrial cardiac myocyte",
+          "ontology_term_id": "CL:0002129"
+        },
+        {
+          "label": "regular ventricular cardiac myocyte",
+          "ontology_term_id": "CL:0002131"
+        },
+        {
+          "label": "valve endothelial cell",
+          "ontology_term_id": "CL:4030033"
+        },
+        {
+          "label": "valve interstitial cell",
+          "ontology_term_id": "CL:4030032"
+        },
+        {
+          "label": "vascular associated smooth muscle cell",
+          "ontology_term_id": "CL:0000359"
+        }
+      ],
+      "citation": "Publication: https://doi.org/10.1101/2024.03.05.583423 Dataset Version: https://datasets.cellxgene.cziscience.com/287a43aa-a1bd-41bd-925e-0ac43fdb1228.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/613f5480-4957-4f80-b804-0e2b85ac454c",
+      "dataset_id": "731e0ae7-e600-470f-a6dc-8c35c28d6c3d",
+      "dataset_version_id": "287a43aa-a1bd-41bd-925e-0ac43fdb1228",
+      "default_embedding": "X_umap",
+      "development_stage": [
+        {
+          "label": "4-day-old stage",
+          "ontology_term_id": "MmusDv:0000114"
+        },
+        {
+          "label": "7-day-old stage",
+          "ontology_term_id": "MmusDv:0000117"
+        },
+        {
+          "label": "Theiler stage 22",
+          "ontology_term_id": "MmusDv:0000029"
+        },
+        {
+          "label": "Theiler stage 24",
+          "ontology_term_id": "MmusDv:0000033"
+        },
+        {
+          "label": "Theiler stage 26",
+          "ontology_term_id": "MmusDv:0000035"
+        },
+        {
+          "label": "Theiler stage 27",
+          "ontology_term_id": "MmusDv:0000036"
+        }
+      ],
+      "disease": [
+        {
+          "label": "normal",
+          "ontology_term_id": "PATO:0000461"
+        }
+      ],
+      "donor_id": [
+        "HeartMat_E14.5_r1",
+        "HeartMat_E14.5_r2",
+        "HeartMat_E14.5_r3",
+        "HeartMat_E14.5_r4",
+        "HeartMat_E14.5_r5",
+        "HeartMat_E14.5_r6",
+        "HeartMat_E16.5_r1",
+        "HeartMat_E16.5_r2",
+        "HeartMat_E16.5_r3",
+        "HeartMat_E16.5_r4",
+        "HeartMat_E16.5_r5",
+        "HeartMat_E16.5_r6",
+        "HeartMat_E18.5_r1",
+        "HeartMat_E18.5_r2",
+        "HeartMat_E18.5_r3",
+        "HeartMat_E18.5_r4",
+        "HeartMat_E18.5_r5",
+        "HeartMat_E18.5_r6",
+        "HeartMat_P0_r1",
+        "HeartMat_P0_r2",
+        "HeartMat_P0_r3",
+        "HeartMat_P0_r4",
+        "HeartMat_P0_r5",
+        "HeartMat_P0_r6",
+        "HeartMat_P4_r1",
+        "HeartMat_P4_r2",
+        "HeartMat_P4_r3",
+        "HeartMat_P4_r4",
+        "HeartMat_P4_r5",
+        "HeartMat_P4_r6",
+        "HeartMat_P7_r1",
+        "HeartMat_P7_r2",
+        "HeartMat_P7_r3",
+        "HeartMat_P7_r4",
+        "HeartMat_P7_r5",
+        "HeartMat_P7_r6"
+      ],
+      "embeddings": [
+        "X_pca",
+        "X_umap"
+      ],
+      "explorer_url": "https://cellxgene.cziscience.com/e/731e0ae7-e600-470f-a6dc-8c35c28d6c3d.cxg/",
+      "feature_biotype": [
+        "gene"
+      ],
+      "feature_count": 22965,
+      "feature_reference": [
+        "NCBITaxon:10090"
+      ],
+      "genetic_perturbation_strategy": null,
+      "is_pre_analysis": false,
+      "is_primary_data": [
+        true
+      ],
+      "mean_genes_per_cell": 1168.0368301553176,
+      "organism": [
+        {
+          "label": "Mus musculus",
+          "ontology_term_id": "NCBITaxon:10090"
+        }
+      ],
+      "perturbation_types": null,
+      "primary_cell_count": 49769,
+      "published_at": "2024-03-25T20:15:56+00:00",
+      "raw_data_location": "raw.X",
+      "revised_at": "2026-06-11T16:53:23+00:00",
+      "schema_version": "7.1.0",
+      "self_reported_ethnicity": [
+        {
+          "label": "na",
+          "ontology_term_id": "na"
+        }
+      ],
+      "sex": [
+        {
+          "label": "female",
+          "ontology_term_id": "PATO:0000383"
+        },
+        {
+          "label": "male",
+          "ontology_term_id": "PATO:0000384"
+        }
+      ],
+      "spatial": null,
+      "suspension_type": [
+        "cell"
+      ],
+      "tissue": [
+        {
+          "label": "heart",
+          "ontology_term_id": "UBERON:0000948",
+          "tissue_type": "tissue"
+        }
+      ],
+      "title": "Mouse perinatal heart maturation scRNA-seq",
+      "tombstone": false,
+      "x_approximate_distribution": null
+    }
+  ],
+  "description": "Single-cell transcriptomic characterization of whole mouse hearts during perinatal development.",
+  "doi": "10.1101/2024.03.05.583423",
+  "is_pre_analysis": false,
+  "links": [
+    {
+      "link_name": "GSE109247",
+      "link_type": "RAW_DATA",
+      "link_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109247"
+    },
+    {
+      "link_name": "GSE150817",
+      "link_type": "RAW_DATA",
+      "link_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150817"
+    },
+    {
+      "link_name": "",
+      "link_type": "DATA_SOURCE",
+      "link_url": "https://github.com/larafeulner"
+    }
+  ],
+  "name": "Mouse perinatal heart maturation scRNA-seq",
+  "published_at": "2024-03-25T20:15:56+00:00",
+  "publisher_metadata": {
+    "authors": [
+      {
+        "family": "Feulner",
+        "given": "Lara"
+      },
+      {
+        "family": "Wünnemann",
+        "given": "Florian"
+      },
+      {
+        "family": "Liang",
+        "given": "Jenna"
+      },
+      {
+        "family": "Hofmann",
+        "given": "Philipp"
+      },
+      {
+        "family": "Hitz",
+        "given": "Marc-Phillip"
+      },
+      {
+        "family": "Schapiro",
+        "given": "Denis"
+      },
+      {
+        "family": "Leclerc",
+        "given": "Severine"
+      },
+      {
+        "family": "van Vliet",
+        "given": "Patrick Piet"
+      },
+      {
+        "family": "Andelfinger",
+        "given": "Gregor"
+      }
+    ],
+    "is_preprint": true,
+    "journal": "bioRxiv",
+    "published_at": 1710028800.0,
+    "published_day": 10,
+    "published_month": 3,
+    "published_year": 2024
+  },
+  "revised_at": "2026-06-11T16:53:23+00:00",
+  "revising_in": null,
+  "revision_of": null,
+  "visibility": "PUBLIC"
+}

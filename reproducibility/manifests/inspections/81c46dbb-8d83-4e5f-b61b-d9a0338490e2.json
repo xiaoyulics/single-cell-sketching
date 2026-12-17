@@ -1,0 +1,284 @@
+{
+  "benchmark_key": "salivary",
+  "dataset_id": "4a90bbba-df97-4a28-83ae-7386fe7d9167",
+  "dataset_version_id": "81c46dbb-8d83-4e5f-b61b-d9a0338490e2",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/81c46dbb-8d83-4e5f-b61b-d9a0338490e2.h5ad",
+    "benchmark_key": "salivary",
+    "dataset_id": "4a90bbba-df97-4a28-83ae-7386fe7d9167",
+    "dataset_version_id": "81c46dbb-8d83-4e5f-b61b-d9a0338490e2",
+    "downloaded_at_utc": "2026-07-24T09:41:55+00:00",
+    "elapsed_seconds": 0.5482922760000122,
+    "filesize_bytes": 83763619,
+    "sha256": "ce5b269f77e40993609953036750f64465660366979d87f6cdaece033c937a85"
+  },
+  "inspected_at_utc": "2026-07-24T09:41:55+00:00",
+  "layers": [],
+  "obs_columns": [
+    "orig.ident",
+    "nCount_RNA",
+    "nFeature_RNA",
+    "percent.mt",
+    "integrated_snn_res.0",
+    "seurat_clusters",
+    "integrated_snn_res.0.01",
+    "integrated_snn_res.0.1",
+    "integrated_snn_res.0.2",
+    "integrated_snn_res.0.3",
+    "integrated_snn_res.0.4",
+    "integrated_snn_res.0.5",
+    "integrated_snn_res.0.6",
+    "integrated_snn_res.0.8",
+    "integrated_snn_res.0.9",
+    "integrated_snn_res.1",
+    "integrated_snn_res.1.2",
+    "integrated_snn_res.1.4",
+    "annotated_clusters",
+    "annotated_clusters.sub",
+    "author_cell_type",
+    "cell_type_ontology_term_id",
+    "donor_id",
+    "library_id_repository",
+    "sample_id",
+    "library_id",
+    "sex_ontology_term_id",
+    "cell_number_loaded",
+    "library_preparation_batch",
+    "library_sequencing_run",
+    "protocol_url",
+    "institute",
+    "sample_collection_site",
+    "sample_collection_relative_time_point",
+    "author_batch_notes",
+    "manner_of_death",
+    "sample_source",
+    "sample_collection_method",
+    "tissue_type",
+    "sampled_site_condition",
+    "tissue_ontology_term_id",
+    "tissue_free_text",
+    "sample_preservation_method",
+    "suspension_type",
+    "cell_enrichment",
+    "cell_viability_percentage",
+    "sample_collection_year",
+    "assay_ontology_term_id",
+    "sequenced_fragment",
+    "sequencing_platform",
+    "is_primary_data",
+    "reference_genome",
+    "gene_annotation_version",
+    "alignment_software",
+    "intron_inclusion",
+    "disease_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 15684
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009922": 15684
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 332,
+        "Schwann cell": 50,
+        "T cell": 555,
+        "basal cell": 418,
+        "endothelial cell": 781,
+        "erythrocyte": 132,
+        "fibroblast": 665,
+        "intercalated cell of salivary gland": 518,
+        "ionocyte": 32,
+        "macrophage": 241,
+        "mucus secreting cell": 265,
+        "myoepithelial cell": 353,
+        "myofibroblast cell": 189,
+        "seromucus secreting cell": 5088,
+        "serous secreting cell": 5097,
+        "striated cell of salivary gland": 968
+      },
+      "unique_count": 16
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000057": 665,
+        "CL:0000084": 555,
+        "CL:0000115": 781,
+        "CL:0000159": 5088,
+        "CL:0000185": 353,
+        "CL:0000186": 189,
+        "CL:0000232": 132,
+        "CL:0000235": 241,
+        "CL:0000236": 332,
+        "CL:0000313": 5097,
+        "CL:0000319": 265,
+        "CL:0000646": 418,
+        "CL:0002573": 50,
+        "CL:0005006": 32,
+        "CL:4052048": 518,
+        "CL:4052049": 968
+      },
+      "unique_count": 16
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "48-year-old stage": 9559,
+        "62-year-old stage": 6125
+      },
+      "unique_count": 2
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 15684
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "HuSMG.f": 6125,
+        "HuSMG.m": 9559
+      },
+      "unique_count": 2
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 15684
+      },
+      "unique_count": 1
+    },
+    "sample_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "SMG12_scRNA": 9559,
+        "SMG15_scRNA": 6125
+      },
+      "unique_count": 2
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 6125,
+        "male": 9559
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 15684
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "submandibular gland": 15684
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0001736": 15684
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 20170,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      15684,
+      20170
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1085673,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 83602.0,
+    "row_sum_median": 4727.5,
+    "row_sum_min": 1589.0,
+    "sample_rows": 1000,
+    "value_max": 28896.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    15684,
+    20170
+  ],
+  "var_columns": [
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      15684,
+      20170
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1085673,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 2895.208984375,
+    "row_sum_median": 882.6984252929688,
+    "row_sum_min": 480.0719299316406,
+    "sample_rows": 1000,
+    "value_max": 8.493300437927246,
+    "value_min": 0.11296897381544113
+  }
+}

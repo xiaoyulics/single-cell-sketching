@@ -1,0 +1,51 @@
+{
+  "benchmark_key": "bone_marrow",
+  "dataset_id": "figshare-file:22008951",
+  "dataset_version_id": "10.6084/m9.figshare.5435866.v8",
+  "download": {
+    "asset_url": "https://ndownloader.figshare.com/files/22008951",
+    "benchmark_key": "bone_marrow",
+    "dataset_id": "figshare-file:22008951",
+    "dataset_version_id": "10.6084/m9.figshare.5435866.v8",
+    "downloaded_at_utc": "2026-07-24T10:10:00+00:00",
+    "elapsed_seconds": 23.504878611000002,
+    "filesize_bytes": 544994817,
+    "sha256": "f568d921240864504d0d9572781a3ba61c86dff102d350e3c26cc8b9cf9fc723"
+  },
+  "inspected_at_utc": "2026-07-24T10:10:47+00:00",
+  "layers": [],
+  "obs_columns": [],
+  "obs_names_unique": true,
+  "obs_summary": {},
+  "obsm": [],
+  "raw_present": false,
+  "raw_var_count": null,
+  "raw_x": null,
+  "raw_x_value_profile": null,
+  "schema_version": "1.0",
+  "shape": [
+    333778,
+    34947
+  ],
+  "var_columns": [],
+  "var_names_unique": true,
+  "x": {
+    "chunks": "(652, 137)",
+    "dtype": "float32",
+    "python_type": "h5py._hl.dataset.Dataset",
+    "shape": [
+      333778,
+      34947
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1497601,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 13283.0,
+    "row_sum_median": 2856.5,
+    "row_sum_min": 317.0,
+    "sample_rows": 1000,
+    "value_max": 280.0,
+    "value_min": 0.0
+  }
+}

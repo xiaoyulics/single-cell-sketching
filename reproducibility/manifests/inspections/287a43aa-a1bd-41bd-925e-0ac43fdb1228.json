@@ -1,0 +1,282 @@
+{
+  "benchmark_key": "heart_dev",
+  "dataset_id": "731e0ae7-e600-470f-a6dc-8c35c28d6c3d",
+  "dataset_version_id": "287a43aa-a1bd-41bd-925e-0ac43fdb1228",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/287a43aa-a1bd-41bd-925e-0ac43fdb1228.h5ad",
+    "benchmark_key": "heart_dev",
+    "dataset_id": "731e0ae7-e600-470f-a6dc-8c35c28d6c3d",
+    "dataset_version_id": "287a43aa-a1bd-41bd-925e-0ac43fdb1228",
+    "downloaded_at_utc": "2026-07-24T09:01:17+00:00",
+    "elapsed_seconds": 7.675446467,
+    "filesize_bytes": 315999000,
+    "sha256": "9bde86992310e3b833b5c185ae6d12a8a04337d240d4aa2fadd57e51d59f4329"
+  },
+  "inspected_at_utc": "2026-07-24T09:23:59+00:00",
+  "layers": [],
+  "obs_columns": [
+    "nCount_RNA",
+    "nFeature_RNA",
+    "percent_mito",
+    "donor_id",
+    "development_stage_ontology_term_id",
+    "sex_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "disease_ontology_term_id",
+    "tissue_type",
+    "tissue_ontology_term_id",
+    "cell_type_ontology_term_id",
+    "assay_ontology_term_id",
+    "suspension_type",
+    "is_primary_data",
+    "age",
+    "celltype_cluster_annotation",
+    "phase",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "Drop-seq": 49769
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0008722": 49769
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 111,
+        "Schwann cell": 94,
+        "T cell": 179,
+        "blood vessel endothelial cell": 2450,
+        "chondrocyte": 48,
+        "endocardial cell": 5141,
+        "endothelial cell of artery": 127,
+        "endothelial cell of lymphatic vessel": 179,
+        "fibroblast of cardiac tissue": 14509,
+        "macrophage": 1664,
+        "mast cell": 50,
+        "melanocyte": 52,
+        "mesothelial cell of epicardium": 1102,
+        "myocyte of sinoatrial node": 468,
+        "neuron": 25,
+        "pericyte": 1179,
+        "regular atrial cardiac myocyte": 4714,
+        "regular ventricular cardiac myocyte": 12333,
+        "valve endothelial cell": 718,
+        "valve interstitial cell": 1876,
+        "vascular associated smooth muscle cell": 2750
+      },
+      "unique_count": 21
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000071": 2450,
+        "CL:0000084": 179,
+        "CL:0000097": 50,
+        "CL:0000138": 48,
+        "CL:0000148": 52,
+        "CL:0000235": 1664,
+        "CL:0000236": 111,
+        "CL:0000359": 2750,
+        "CL:0000540": 25,
+        "CL:0000669": 1179,
+        "CL:0002129": 4714,
+        "CL:0002131": 12333,
+        "CL:0002138": 179,
+        "CL:0002350": 5141,
+        "CL:0002548": 14509,
+        "CL:0002573": 94,
+        "CL:0011019": 1102,
+        "CL:1000409": 468,
+        "CL:1000413": 127,
+        "CL:4030032": 1876,
+        "CL:4030033": 718
+      },
+      "unique_count": 21
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "4-day-old stage": 8922,
+        "7-day-old stage": 8291,
+        "Theiler stage 22": 8889,
+        "Theiler stage 24": 8396,
+        "Theiler stage 26": 6058,
+        "Theiler stage 27": 9213
+      },
+      "unique_count": 6
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 49769
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "HeartMat_E14.5_r1": 2176,
+        "HeartMat_E14.5_r2": 2561,
+        "HeartMat_E14.5_r3": 1868,
+        "HeartMat_E14.5_r4": 334,
+        "HeartMat_E14.5_r5": 990,
+        "HeartMat_E14.5_r6": 960,
+        "HeartMat_E16.5_r1": 1388,
+        "HeartMat_E16.5_r2": 768,
+        "HeartMat_E16.5_r3": 1448,
+        "HeartMat_E16.5_r4": 1991,
+        "HeartMat_E16.5_r5": 1250,
+        "HeartMat_E16.5_r6": 1551,
+        "HeartMat_E18.5_r1": 954,
+        "HeartMat_E18.5_r2": 1022,
+        "HeartMat_E18.5_r3": 1333,
+        "HeartMat_E18.5_r4": 711,
+        "HeartMat_E18.5_r5": 897,
+        "HeartMat_E18.5_r6": 1141,
+        "HeartMat_P0_r1": 1779,
+        "HeartMat_P0_r2": 1470,
+        "HeartMat_P0_r3": 772,
+        "HeartMat_P0_r4": 1865,
+        "HeartMat_P0_r5": 1598,
+        "HeartMat_P0_r6": 1729,
+        "HeartMat_P4_r1": 869,
+        "HeartMat_P4_r2": 1729,
+        "HeartMat_P4_r3": 1439,
+        "HeartMat_P4_r4": 1442,
+        "HeartMat_P4_r5": 1421,
+        "HeartMat_P4_r6": 2022,
+        "HeartMat_P7_r1": 1770,
+        "HeartMat_P7_r2": 1268,
+        "HeartMat_P7_r3": 898,
+        "HeartMat_P7_r4": 1685,
+        "HeartMat_P7_r5": 1116,
+        "HeartMat_P7_r6": 1554
+      },
+      "unique_count": 36
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 49769
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 26310,
+        "male": 23459
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 49769
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "heart": 49769
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0000948": 49769
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 22965,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      49769,
+      22965
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1130544,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 5903.0,
+    "row_sum_median": 1638.5,
+    "row_sum_min": 618.0,
+    "sample_rows": 1000,
+    "value_max": 234.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    49769,
+    22965
+  ],
+  "var_columns": [
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      49769,
+      22965
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1130544,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 3756.785888671875,
+    "row_sum_median": 2299.27978515625,
+    "row_sum_min": 1443.15283203125,
+    "sample_rows": 1000,
+    "value_max": 6.706741809844971,
+    "value_min": 0.9906212091445923
+  }
+}

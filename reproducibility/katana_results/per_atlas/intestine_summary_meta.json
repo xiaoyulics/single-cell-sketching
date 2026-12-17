@@ -1,0 +1,18 @@
+{
+  "dataset": "intestine",
+  "n_cells": 72120,
+  "n_features_total": 60606,
+  "n_types": 46,
+  "n_rare_2pct": 32,
+  "n_rare_05pct": 22,
+  "n_donors": 5,
+  "discreteness_silhouette": 0.10214955331812224,
+  "full_kmeans_ari_seed0": 0.4388898446524042,
+  "full_kmeans_ari_mean6": 0.4658814352820238,
+  "full_kmeans_ari_sd6": 0.037149096032145675,
+  "full_kmeans_ami_mean6": 0.713025440585272,
+  "deff_median_ridge": 27.77542260190242,
+  "max_leverage_mult": 18.655771111085492,
+  "top1pct_leverage_share": 0.08795683068356473,
+  "top3_abundant_mass_share": 0.4071963394342762
+}

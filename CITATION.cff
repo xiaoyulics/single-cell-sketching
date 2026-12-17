@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite our paper."
+title: "Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees"
+type: software
+license: MIT
+authors:
+  - given-names: Xiaoyu
+    family-names: Li
+    email: xiaoyu.li2@unsw.edu.au
+    affiliation: University of New South Wales
+  - given-names: Luke
+    family-names: Thompson
+    affiliation: University of Sydney
+  - given-names: Zheng
+    family-names: Gao
+    affiliation: University of New South Wales
+  - given-names: Dai
+    family-names: Shi
+    affiliation: University of Cambridge
+  - given-names: Jiaojiao
+    family-names: Jiang
+    affiliation: University of New South Wales
+  - given-names: Junbin
+    family-names: Gao
+    affiliation: University of Sydney
+  - given-names: Andi
+    family-names: Han
+    affiliation: University of Sydney
+preferred-citation:
+  type: article
+  title: "Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees"
+  year: 2026
+  authors:
+    - given-names: Xiaoyu
+      family-names: Li
+    - given-names: Luke
+      family-names: Thompson
+    - given-names: Zheng
+      family-names: Gao
+    - given-names: Dai
+      family-names: Shi
+    - given-names: Jiaojiao
+      family-names: Jiang
+    - given-names: Junbin
+      family-names: Gao
+    - given-names: Andi
+      family-names: Han

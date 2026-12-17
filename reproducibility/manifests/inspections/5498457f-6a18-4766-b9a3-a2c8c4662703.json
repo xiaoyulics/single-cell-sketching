@@ -1,0 +1,352 @@
+{
+  "benchmark_key": "spleen",
+  "dataset_id": "cee11228-9f0b-4e57-afe2-cfe15ee56312",
+  "dataset_version_id": "5498457f-6a18-4766-b9a3-a2c8c4662703",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/5498457f-6a18-4766-b9a3-a2c8c4662703.h5ad",
+    "benchmark_key": "spleen",
+    "dataset_id": "cee11228-9f0b-4e57-afe2-cfe15ee56312",
+    "dataset_version_id": "5498457f-6a18-4766-b9a3-a2c8c4662703",
+    "downloaded_at_utc": "2026-07-24T09:06:54+00:00",
+    "elapsed_seconds": 178.616179666,
+    "filesize_bytes": 2654711797,
+    "sha256": "abd9f7dee260e9f87cc3924dd8dd530f60c84cf8cd69caec010f16a99b1f0e1d"
+  },
+  "inspected_at_utc": "2026-07-24T09:07:18+00:00",
+  "layers": [
+    "decontXcounts",
+    "scale_data"
+  ],
+  "obs_columns": [
+    "donor_id",
+    "tissue_in_publication",
+    "anatomical_position",
+    "method",
+    "cdna_plate",
+    "library_plate",
+    "notes",
+    "cdna_well",
+    "assay_ontology_term_id",
+    "sample_id",
+    "replicate",
+    "10X_run",
+    "ambient_removal",
+    "donor_method",
+    "donor_assay",
+    "donor_tissue",
+    "donor_tissue_assay",
+    "cell_type_ontology_term_id",
+    "compartment",
+    "broad_cell_class",
+    "free_annotation",
+    "manually_annotated",
+    "published_2022",
+    "n_genes_by_counts",
+    "total_counts",
+    "total_counts_mt",
+    "pct_counts_mt",
+    "total_counts_ercc",
+    "pct_counts_ercc",
+    "_scvi_batch",
+    "_scvi_labels",
+    "scvi_leiden_donorassay_full",
+    "ethnicity_original",
+    "scvi_leiden_res05_tissue",
+    "sample_number",
+    "suspension_type",
+    "tissue_type",
+    "disease_ontology_term_id",
+    "is_primary_data",
+    "tissue_ontology_term_id",
+    "sex_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 55454,
+        "10x 5' v2": 12147,
+        "Smart-seq2": 2847
+      },
+      "unique_count": 3
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0008931": 2847,
+        "EFO:0009900": 12147,
+        "EFO:0009922": 55454
+      },
+      "unique_count": 3
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 16557,
+        "CD4-positive, alpha-beta T cell": 2742,
+        "CD8-positive, alpha-beta T cell": 10887,
+        "T cell": 151,
+        "basophil": 2,
+        "classical monocyte": 4462,
+        "endothelial cell": 1350,
+        "erythrocyte": 406,
+        "fibroblast": 1,
+        "hematopoietic precursor cell": 68,
+        "hematopoietic stem cell": 2,
+        "innate lymphoid cell": 170,
+        "intermediate monocyte": 396,
+        "macrophage": 2806,
+        "mature NK T cell": 1029,
+        "monocyte": 3114,
+        "myeloid dendritic cell": 17,
+        "naive thymus-derived CD4-positive, alpha-beta T cell": 2317,
+        "naive thymus-derived CD8-positive, alpha-beta T cell": 622,
+        "natural killer cell": 3944,
+        "neutrophil": 14901,
+        "non-classical monocyte": 126,
+        "plasma cell": 3976,
+        "plasmacytoid dendritic cell": 6,
+        "platelet": 54,
+        "regulatory T cell": 342
+      },
+      "unique_count": 26
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000037": 2,
+        "CL:0000057": 1,
+        "CL:0000084": 151,
+        "CL:0000115": 1350,
+        "CL:0000232": 406,
+        "CL:0000233": 54,
+        "CL:0000235": 2806,
+        "CL:0000236": 16557,
+        "CL:0000576": 3114,
+        "CL:0000623": 3944,
+        "CL:0000624": 2742,
+        "CL:0000625": 10887,
+        "CL:0000767": 2,
+        "CL:0000775": 14901,
+        "CL:0000782": 17,
+        "CL:0000784": 6,
+        "CL:0000786": 3976,
+        "CL:0000814": 1029,
+        "CL:0000815": 342,
+        "CL:0000860": 4462,
+        "CL:0000875": 126,
+        "CL:0000895": 2317,
+        "CL:0000900": 622,
+        "CL:0001065": 170,
+        "CL:0002393": 396,
+        "CL:0008001": 68
+      },
+      "unique_count": 26
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "45-year-old stage": 13479,
+        "56-year-old stage": 13106,
+        "59-year-old stage": 21463,
+        "60-year-old stage": 4105,
+        "61-year-old stage": 8948,
+        "69-year-old stage": 9347
+      },
+      "unique_count": 6
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 70448
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14": 21463,
+        "TSP2": 8948,
+        "TSP21": 13479,
+        "TSP25": 4105,
+        "TSP27": 13106,
+        "TSP7": 9347
+      },
+      "unique_count": 6
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "False": 70448
+      },
+      "unique_count": 1
+    },
+    "sample_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14_Spleen_NA_10X_1_1": 6435,
+        "TSP14_Spleen_NA_10X_1_1_5Prime": 4321,
+        "TSP14_Spleen_NA_10X_2_1": 5902,
+        "TSP14_Spleen_NA_10X_2_1_5Prime": 4160,
+        "TSP14_Spleen_NA_SS2_B134022_D101280_ImmuneLineageNeg": 209,
+        "TSP14_Spleen_NA_SS2_B134023_D101281_ImmuneLineageNeg": 163,
+        "TSP14_Spleen_NA_SS2_B134023_D101281_Stromal": 25,
+        "TSP14_Spleen_NA_SS2_B134611_D101282_Endothelial": 10,
+        "TSP14_Spleen_NA_SS2_B134611_D101282_Granulocytes": 14,
+        "TSP14_Spleen_NA_SS2_B134618_D101283_ImmuneLineagePos": 224,
+        "TSP21_Spleen_NA_10X_1_1": 2052,
+        "TSP21_Spleen_NA_10X_2_1": 3058,
+        "TSP21_Spleen_NA_10X_3_1": 5748,
+        "TSP21_Spleen_NA_10X_3_1_5prime": 2621,
+        "TSP25_Spleen_NA_10X_1_1": 1047,
+        "TSP25_Spleen_NA_10X_1_1_5prime": 1045,
+        "TSP25_Spleen_NA_10X_2_1": 2013,
+        "TSP27_Spleen_NA_10X3primev31_1_1": 8001,
+        "TSP27_Spleen_NA_10X3primev31_2_1": 5105,
+        "TSP2_Spleen_NA_10X_1_1": 5086,
+        "TSP2_Spleen_NA_10X_2_1": 2847,
+        "TSP2_Spleen_NA_SS2_B113451_B133325_ImmuneLineagePos": 180,
+        "TSP2_Spleen_NA_SS2_B113451_B133325_Stromal": 89,
+        "TSP2_Spleen_NA_SS2_B113701_B104856_ImmuneLineagePos": 345,
+        "TSP2_Spleen_NA_SS2_B114583_B104854_Endothelial": 78,
+        "TSP2_Spleen_NA_SS2_B114583_B104854_Granulocytes": 39,
+        "TSP2_Spleen_NA_SS2_B114615_B133086_ImmuneLineageNeg": 284,
+        "TSP7_Spleen_NA_10X_1_1": 5611,
+        "TSP7_Spleen_NA_10X_2_1": 2549,
+        "TSP7_Spleen_NA_SS2_B134152_B114730_ImmuneLineagePos": 349,
+        "TSP7_Spleen_NA_SS2_B134153_B114729_Granulocytes": 125,
+        "TSP7_Spleen_NA_SS2_B134153_B114729_Stromal": 108,
+        "TSP7_Spleen_NA_SS2_B134166_B114749_ImmuneLineageNeg": 287,
+        "TSP7_Spleen_NA_SS2_B134167_B114748_ImmuneLineageNeg": 148,
+        "TSP7_Spleen_NA_SS2_B134167_B114748_ImmuneLineagePos": 170
+      },
+      "unique_count": 35
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 44880,
+        "male": 25568
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 70448
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "spleen": 70448
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0002106": 70448
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_scvi",
+    "X_tissue_uncorrected_umap",
+    "X_umap",
+    "X_umap_scvi_full_donorassay",
+    "X_umap_tissue_scvi_donorassay",
+    "X_uncorrected_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 60606,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      70448,
+      60606
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1884970,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 16606702.0,
+    "row_sum_median": 580422.0,
+    "row_sum_min": 5174.0,
+    "sample_rows": 1000,
+    "value_max": 4750659.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    70448,
+    60606
+  ],
+  "var_columns": [
+    "ensembl_id",
+    "genome",
+    "mt",
+    "ercc",
+    "n_cells_by_counts",
+    "mean_counts",
+    "pct_dropout_by_counts",
+    "total_counts",
+    "mean",
+    "std",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      70448,
+      60606
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1884970,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 3731.5751953125,
+    "row_sum_median": 1972.1248779296875,
+    "row_sum_min": 333.7127685546875,
+    "sample_rows": 1000,
+    "value_max": 8.782444953918457,
+    "value_min": 0.0006017526611685753
+  }
+}

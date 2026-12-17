@@ -1,0 +1,18 @@
+{
+  "dataset": "lung",
+  "n_cells": 65844,
+  "n_features_total": 60606,
+  "n_types": 33,
+  "n_rare_2pct": 20,
+  "n_rare_05pct": 10,
+  "n_donors": 4,
+  "discreteness_silhouette": 0.2265149665325057,
+  "full_kmeans_ari_seed0": 0.4934765760610316,
+  "full_kmeans_ari_mean6": 0.5028492536342632,
+  "full_kmeans_ari_sd6": 0.016968654086808206,
+  "full_kmeans_ami_mean6": 0.7415036666205702,
+  "deff_median_ridge": 27.28413888427256,
+  "max_leverage_mult": 9.068595304039755,
+  "top1pct_leverage_share": 0.05611731753737713,
+  "top3_abundant_mass_share": 0.5364649778263775
+}

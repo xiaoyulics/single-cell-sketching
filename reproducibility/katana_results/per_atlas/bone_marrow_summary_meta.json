@@ -1,0 +1,18 @@
+{
+  "dataset": "bone_marrow",
+  "n_cells": 40220,
+  "n_features_total": 17943,
+  "n_types": 18,
+  "n_rare_2pct": 6,
+  "n_rare_05pct": 2,
+  "n_donors": 17,
+  "discreteness_silhouette": -0.01992811717576296,
+  "full_kmeans_ari_seed0": 0.49471194432095944,
+  "full_kmeans_ari_mean6": 0.5014478481903016,
+  "full_kmeans_ari_sd6": 0.07115224606999856,
+  "full_kmeans_ami_mean6": 0.6842616345815532,
+  "deff_median_ridge": 27.50096529686964,
+  "max_leverage_mult": 26.229732791412882,
+  "top1pct_leverage_share": 0.08026537876361681,
+  "top3_abundant_mass_share": 0.5536548980606664
+}

@@ -1,0 +1,371 @@
+{
+  "benchmark_key": "lung",
+  "dataset_id": "0d2ee4ac-05ee-40b2-afb6-ebb584caa867",
+  "dataset_version_id": "fddf43a3-b7c8-49e9-ac0a-5e24b390849f",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/fddf43a3-b7c8-49e9-ac0a-5e24b390849f.h5ad",
+    "benchmark_key": "lung",
+    "dataset_id": "0d2ee4ac-05ee-40b2-afb6-ebb584caa867",
+    "dataset_version_id": "fddf43a3-b7c8-49e9-ac0a-5e24b390849f",
+    "downloaded_at_utc": "2026-07-24T09:22:06+00:00",
+    "elapsed_seconds": 213.74063856199996,
+    "filesize_bytes": 3196847981,
+    "sha256": "fc804117a0beadbe1c8aae5e778b8d984f655c9e22280038b32813ee0d916a8f"
+  },
+  "inspected_at_utc": "2026-07-24T09:22:30+00:00",
+  "layers": [
+    "decontXcounts",
+    "scale_data"
+  ],
+  "obs_columns": [
+    "donor_id",
+    "tissue_in_publication",
+    "anatomical_position",
+    "method",
+    "cdna_plate",
+    "library_plate",
+    "notes",
+    "cdna_well",
+    "assay_ontology_term_id",
+    "sample_id",
+    "replicate",
+    "10X_run",
+    "ambient_removal",
+    "donor_method",
+    "donor_assay",
+    "donor_tissue",
+    "donor_tissue_assay",
+    "cell_type_ontology_term_id",
+    "compartment",
+    "broad_cell_class",
+    "free_annotation",
+    "manually_annotated",
+    "published_2022",
+    "n_genes_by_counts",
+    "total_counts",
+    "total_counts_mt",
+    "pct_counts_mt",
+    "total_counts_ercc",
+    "pct_counts_ercc",
+    "_scvi_batch",
+    "_scvi_labels",
+    "scvi_leiden_donorassay_full",
+    "ethnicity_original",
+    "scvi_leiden_res05_tissue",
+    "sample_number",
+    "suspension_type",
+    "tissue_type",
+    "disease_ontology_term_id",
+    "is_primary_data",
+    "tissue_ontology_term_id",
+    "sex_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 62954,
+        "Smart-seq2": 2893
+      },
+      "unique_count": 2
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0008931": 2893,
+        "EFO:0009922": 62954
+      },
+      "unique_count": 2
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 663,
+        "CD4-positive, alpha-beta T cell": 2124,
+        "CD8-positive, alpha-beta T cell": 1898,
+        "adventitial cell": 581,
+        "alveolar adventitial fibroblast": 1113,
+        "basal cell": 4015,
+        "basophil": 1322,
+        "bronchial smooth muscle cell": 220,
+        "capillary endothelial cell": 7243,
+        "classical monocyte": 1569,
+        "club cell": 1747,
+        "endothelial cell of artery": 1754,
+        "endothelial cell of lymphatic vessel": 315,
+        "intermediate monocyte": 2785,
+        "lung multiciliated epithelial cell": 1209,
+        "macrophage": 16486,
+        "mast cell": 3,
+        "mature NK T cell": 163,
+        "mesothelial cell": 18,
+        "monocyte": 506,
+        "myeloid dendritic cell": 33,
+        "natural killer cell": 1019,
+        "neutrophil": 371,
+        "non-classical monocyte": 527,
+        "pericyte": 739,
+        "plasma cell": 148,
+        "plasmacytoid dendritic cell": 19,
+        "pulmonary alveolar type 1 cell": 3116,
+        "pulmonary alveolar type 2 cell": 11594,
+        "pulmonary ionocyte": 25,
+        "respiratory tract goblet cell": 1040,
+        "serous cell of epithelium of bronchus": 15,
+        "vascular associated smooth muscle cell": 131,
+        "vein endothelial cell": 1336
+      },
+      "unique_count": 34
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000077": 18,
+        "CL:0000097": 3,
+        "CL:0000158": 1747,
+        "CL:0000235": 16486,
+        "CL:0000236": 663,
+        "CL:0000359": 131,
+        "CL:0000576": 506,
+        "CL:0000623": 1019,
+        "CL:0000624": 2124,
+        "CL:0000625": 1898,
+        "CL:0000646": 4015,
+        "CL:0000669": 739,
+        "CL:0000767": 1322,
+        "CL:0000775": 371,
+        "CL:0000782": 33,
+        "CL:0000784": 19,
+        "CL:0000786": 148,
+        "CL:0000814": 163,
+        "CL:0000860": 1569,
+        "CL:0000875": 527,
+        "CL:0002062": 3116,
+        "CL:0002063": 11594,
+        "CL:0002138": 315,
+        "CL:0002144": 7243,
+        "CL:0002370": 1040,
+        "CL:0002393": 2785,
+        "CL:0002503": 581,
+        "CL:0002543": 1336,
+        "CL:0002598": 220,
+        "CL:0017000": 25,
+        "CL:1000271": 1209,
+        "CL:1000331": 15,
+        "CL:1000413": 1754,
+        "CL:4028006": 1113
+      },
+      "unique_count": 34
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "59-year-old stage": 29483,
+        "60-year-old stage": 11716,
+        "61-year-old stage": 24648
+      },
+      "unique_count": 3
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 65847
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP1": 16484,
+        "TSP14": 12999,
+        "TSP2": 24648,
+        "TSP25": 11716
+      },
+      "unique_count": 4
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "False": 65847
+      },
+      "unique_count": 1
+    },
+    "sample_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14_Lung_Distal_10X_1_1": 3018,
+        "TSP14_Lung_Distal_SS2_B134542_D101264_Endothelial": 87,
+        "TSP14_Lung_Distal_SS2_B134542_D101264_Epithelial": 91,
+        "TSP14_Lung_Distal_SS2_B134542_D101264_Immune": 75,
+        "TSP14_Lung_Distal_SS2_B134542_D101264_Stromal": 7,
+        "TSP14_Lung_Distal_SS2_B134543_D101269_Endothelial": 83,
+        "TSP14_Lung_Distal_SS2_B134543_D101269_Epithelial": 87,
+        "TSP14_Lung_Distal_SS2_B134543_D101269_Immune": 47,
+        "TSP14_Lung_Distal_SS2_B134543_D101269_Stromal": 3,
+        "TSP14_Lung_NA_10X_2_1": 3055,
+        "TSP14_Lung_Proximal_10X_1_1": 5630,
+        "TSP14_Lung_Proximal_SS2_B133800_D101263_Endothelial": 76,
+        "TSP14_Lung_Proximal_SS2_B133800_D101263_Epithelial": 76,
+        "TSP14_Lung_Proximal_SS2_B133800_D101263_Immune": 65,
+        "TSP14_Lung_Proximal_SS2_B133800_D101263_Stromal": 26,
+        "TSP14_Lung_Proximal_SS2_B133801_D101256_EpithelialNeuronal": 310,
+        "TSP14_Lung_Proximal_SS2_B134631_D101271_Endothelial": 31,
+        "TSP14_Lung_Proximal_SS2_B134631_D101271_Epithelial": 65,
+        "TSP14_Lung_Proximal_SS2_B134631_D101271_Immune": 83,
+        "TSP14_Lung_Proximal_SS2_B134631_D101271_Stromal": 84,
+        "TSP1_Lung_Distal_10X3primev31_1_1": 5917,
+        "TSP1_Lung_MedialDistal_SS2_B107809_B107809Blue_EndothelialEpithelial": 153,
+        "TSP1_Lung_MedialDistal_SS2_B107811_B107811Blue_Immune": 101,
+        "TSP1_Lung_MedialDistal_SS2_B107811_B107811Blue_Stromal": 57,
+        "TSP1_Lung_Medial_10X3primev31_1_1": 5697,
+        "TSP1_Lung_Proximal_10X3primev31_1_1": 4180,
+        "TSP1_Lung_Proximal_SS2_B107810_B107810Blue_Immune": 131,
+        "TSP1_Lung_Proximal_SS2_B107810_B107810Blue_Stromal": 60,
+        "TSP1_Lung_Proximal_SS2_B107813_B107813Blue_EndothelialEpithelial": 188,
+        "TSP25_Lung_Distal_10X_1_1": 2621,
+        "TSP25_Lung_Distal_10X_2_1": 2171,
+        "TSP25_Lung_Proximal_10X_1_1": 2939,
+        "TSP25_Lung_Proximal_10X_2_1": 3985,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113239_B111879_Immune": 28,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113239_B111879_Stromal": 15,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113373_B134458_Immune": 18,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113373_B134458_Stromal": 73,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113377_B111739_Endothelial": 80,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113377_B111739_Epithelial": 44,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113378_B104862_Endothelial": 183,
+        "TSP2_Lung_ProxMedialDistal_SS2_B113378_B104862_Epithelial": 175,
+        "TSP2_Lung_Proximal_SS2_B113240_B134457_Live": 205,
+        "TSP2_Lung_Proximal_SS2_B113453_B133092_Live": 86,
+        "TSP2_Lung_proxmedialdistal_10X_1_1": 11393,
+        "TSP2_Lung_proxmedialdistal_10X_1_2": 12348
+      },
+      "unique_count": 45
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 41132,
+        "male": 24715
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 65847
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "lung": 65847
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0002048": 65847
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_scvi",
+    "X_tissue_uncorrected_umap",
+    "X_umap",
+    "X_umap_scvi_full_donorassay",
+    "X_umap_tissue_scvi_donorassay",
+    "X_uncorrected_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 60606,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      65847,
+      60606
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 3764363,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 14711560.0,
+    "row_sum_median": 3523112.5,
+    "row_sum_min": 6744.0,
+    "sample_rows": 1000,
+    "value_max": 2491817.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    65847,
+    60606
+  ],
+  "var_columns": [
+    "ensembl_id",
+    "genome",
+    "mt",
+    "ercc",
+    "n_cells_by_counts",
+    "mean_counts",
+    "pct_dropout_by_counts",
+    "total_counts",
+    "mean",
+    "std",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      65847,
+      60606
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 3764363,
+    "noninteger_fraction": 0.9999997343508051,
+    "row_sum_max": 4313.61083984375,
+    "row_sum_median": 2686.3466796875,
+    "row_sum_min": 290.4675598144531,
+    "sample_rows": 1000,
+    "value_max": 8.733540534973145,
+    "value_min": 0.0006785428849980235
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "generation": "clean_v1_cross_atlas_candidates",
+  "frozen_before_cross_atlas_results": true,
+  "rows": [
+    {
+      "benchmark_key": "spleen",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "4d74781b-8186-4c9a-b659-ff4dc4601d91",
+      "dataset_id": "644a578d-ffdc-446b-9679-e7ab4c919c13",
+      "dataset_version_id": "7e526bde-0076-4293-9cb9-ed23a7e9e83b",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/7e526bde-0076-4293-9cb9-ed23a7e9e83b.h5ad",
+      "asset_filesize_bytes": 435100205,
+      "catalog_cells": 94256,
+      "restriction": "fresh_preservation_timepoint"
+    },
+    {
+      "benchmark_key": "thymus",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "de13e3e2-23b6-40ed-a413-e9e12d7d3910",
+      "dataset_id": "cda2c8cd-be1c-42e5-b2cd-162caa1c4ce7",
+      "dataset_version_id": "027cb841-f726-45e9-8cea-ac5484c24474",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/027cb841-f726-45e9-8cea-ac5484c24474.h5ad",
+      "asset_filesize_bytes": 2611344248,
+      "catalog_cells": 255901,
+      "restriction": "comparable_age_and_shared_parent_labels"
+    },
+    {
+      "benchmark_key": "lung",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "625f6bf4-2f33-4942-962e-35243d284837",
+      "dataset_id": "3de0ad6d-4378-4f62-b37b-ec0b75a50d94",
+      "dataset_version_id": "92167705-4b81-4c4b-a0b5-abe08910415e",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/92167705-4b81-4c4b-a0b5-abe08910415e.h5ad",
+      "asset_filesize_bytes": 340444649,
+      "catalog_cells": 46500,
+      "restriction": "healthy_lung"
+    },
+    {
+      "benchmark_key": "retina",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "1a486c4c-c115-4721-8c9f-f9f096e10857",
+      "dataset_id": "856c1b98-5727-49da-bf0f-151bdb8cb056",
+      "dataset_version_id": "20236e1d-6c4d-451d-b6eb-a8f58075e6c3",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/20236e1d-6c4d-451d-b6eb-a8f58075e6c3.h5ad",
+      "asset_filesize_bytes": 54661565,
+      "catalog_cells": 20091,
+      "restriction": "macula_and_periphery"
+    },
+    {
+      "benchmark_key": "intestine",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "e33ffcd3-7cbf-4b8c-b0f4-85587ad5019a",
+      "dataset_id": "80a2c5b6-02e7-4fc0-9f12-179f5247c1bc",
+      "dataset_version_id": "c54fbb37-2a1f-451a-815b-3b1fc034b62e",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/c54fbb37-2a1f-451a-815b-3b1fc034b62e.h5ad",
+      "asset_filesize_bytes": 5727685911,
+      "catalog_cells": 428469,
+      "restriction": "adult_normal_primary_only"
+    },
+    {
+      "benchmark_key": "vasculature",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "172c8f6d-2afa-46ae-8c62-ced6b0827853",
+      "dataset_id": "82691839-6879-4810-90f3-67e953f328a3",
+      "dataset_version_id": "43a7e4b4-3d41-457c-b0f8-78fce2e59e0c",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/43a7e4b4-3d41-457c-b0f8-78fce2e59e0c.h5ad",
+      "asset_filesize_bytes": 627867396,
+      "catalog_cells": 71689,
+      "restriction": "aneurysmal_aorta_stress_test"
+    },
+    {
+      "benchmark_key": "salivary",
+      "source_role": "external_query_candidate",
+      "source_system": "cellxgene",
+      "collection_id": "964581c3-b5ac-494d-9bd4-0dcb6fb058da",
+      "dataset_id": "4a90bbba-df97-4a28-83ae-7386fe7d9167",
+      "dataset_version_id": "81c46dbb-8d83-4e5f-b61b-d9a0338490e2",
+      "asset_url": "https://datasets.cellxgene.cziscience.com/81c46dbb-8d83-4e5f-b61b-d9a0338490e2.h5ad",
+      "asset_filesize_bytes": 83763619,
+      "catalog_cells": 15684,
+      "restriction": "submandibular_only"
+    },
+    {
+      "benchmark_key": "bone_marrow",
+      "source_role": "external_query_candidate",
+      "source_system": "figshare",
+      "collection_id": "figshare:5435866",
+      "dataset_id": "figshare-file:22008951",
+      "dataset_version_id": "10.6084/m9.figshare.5435866.v8",
+      "asset_url": "https://ndownloader.figshare.com/files/22008951",
+      "asset_filesize_bytes": 544994817,
+      "catalog_cells": 405796,
+      "restriction": "whole_BoneMarrow_only_exclude_enriched_fractions"
+    },
+    {
+      "benchmark_key": "heart_dev",
+      "source_role": "external_query_candidate",
+      "source_system": "geo",
+      "collection_id": "GSE193346",
+      "dataset_id": "GSE193346_C57BL6",
+      "dataset_version_id": "GSE193346_C57BL6_seurat_object",
+      "asset_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193346/suppl/GSE193346_C57BL6_seurat_object.rds.gz",
+      "asset_filesize_bytes": 4902431344,
+      "catalog_cells": 25436,
+      "restriction": "C57BL6_only_freeze_stage_chamber_map"
+    }
+  ]
+}

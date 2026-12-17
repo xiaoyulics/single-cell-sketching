@@ -1,0 +1,257 @@
+{
+  "collection_id": "e9c73b68-e980-49c2-8d0d-1c9cab21507e",
+  "collection_url": "https://cellxgene.cziscience.com/collections/e9c73b68-e980-49c2-8d0d-1c9cab21507e",
+  "collection_version_id": "c3b64534-3c05-48ea-a0a1-823199e43bdd",
+  "consortia": [],
+  "contact_email": "andrew-voigt@uiowa.edu",
+  "contact_name": "Andrew Voigt",
+  "created_at": "2026-06-10T16:04:02+00:00",
+  "curator_name": "Brian J Mott",
+  "datasets": [
+    {
+      "assay": [
+        {
+          "label": "10x 3' v3",
+          "ontology_term_id": "EFO:0009922"
+        }
+      ],
+      "assets": [
+        {
+          "filesize": 264438607,
+          "filetype": "H5AD",
+          "url": "https://datasets.cellxgene.cziscience.com/5d37ddd9-06bf-4e8b-bfde-3f07fd49e774.h5ad"
+        }
+      ],
+      "cell_count": 34323,
+      "cell_type": [
+        {
+          "label": "Mueller cell",
+          "ontology_term_id": "CL:0000636"
+        },
+        {
+          "label": "amacrine cell",
+          "ontology_term_id": "CL:0000561"
+        },
+        {
+          "label": "cone retinal bipolar cell",
+          "ontology_term_id": "CL:0000752"
+        },
+        {
+          "label": "microglial cell",
+          "ontology_term_id": "CL:0000129"
+        },
+        {
+          "label": "pericyte",
+          "ontology_term_id": "CL:0000669"
+        },
+        {
+          "label": "retina horizontal cell",
+          "ontology_term_id": "CL:0000745"
+        },
+        {
+          "label": "retinal astrocyte",
+          "ontology_term_id": "CL:4033015"
+        },
+        {
+          "label": "retinal blood vessel endothelial cell",
+          "ontology_term_id": "CL:0002585"
+        },
+        {
+          "label": "retinal cone cell",
+          "ontology_term_id": "CL:0000573"
+        },
+        {
+          "label": "retinal ganglion cell",
+          "ontology_term_id": "CL:0000740"
+        },
+        {
+          "label": "retinal rod cell",
+          "ontology_term_id": "CL:0000604"
+        },
+        {
+          "label": "rod bipolar cell",
+          "ontology_term_id": "CL:0000751"
+        }
+      ],
+      "citation": "Publication: https://doi.org/10.1093/hmg/ddab140 Dataset Version: https://datasets.cellxgene.cziscience.com/5d37ddd9-06bf-4e8b-bfde-3f07fd49e774.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/e9c73b68-e980-49c2-8d0d-1c9cab21507e",
+      "dataset_id": "f5be9ed2-5d41-4a52-91e4-4ff24ff84900",
+      "dataset_version_id": "5d37ddd9-06bf-4e8b-bfde-3f07fd49e774",
+      "default_embedding": "X_umap",
+      "development_stage": [
+        {
+          "label": "59-year-old stage",
+          "ontology_term_id": "HsapDv:0000153"
+        },
+        {
+          "label": "63-year-old stage",
+          "ontology_term_id": "HsapDv:0000157"
+        },
+        {
+          "label": "71-year-old stage",
+          "ontology_term_id": "HsapDv:0000165"
+        },
+        {
+          "label": "78-year-old stage",
+          "ontology_term_id": "HsapDv:0000172"
+        }
+      ],
+      "disease": [
+        {
+          "label": "macular degeneration",
+          "ontology_term_id": "MONDO:0003004"
+        },
+        {
+          "label": "normal",
+          "ontology_term_id": "PATO:0000461"
+        }
+      ],
+      "donor_id": [
+        "donor_5_GSE169047",
+        "donor_6_GSE169047",
+        "donor_7_GSE169047",
+        "donor_8_GSE169047"
+      ],
+      "embeddings": [
+        "X_pca",
+        "X_umap"
+      ],
+      "explorer_url": "https://cellxgene.cziscience.com/e/f5be9ed2-5d41-4a52-91e4-4ff24ff84900.cxg/",
+      "feature_biotype": [
+        "gene"
+      ],
+      "feature_count": 32345,
+      "feature_reference": [
+        "NCBITaxon:9606"
+      ],
+      "genetic_perturbation_strategy": null,
+      "is_pre_analysis": false,
+      "is_primary_data": [
+        true
+      ],
+      "mean_genes_per_cell": 1578.3197855665298,
+      "organism": [
+        {
+          "label": "Homo sapiens",
+          "ontology_term_id": "NCBITaxon:9606"
+        }
+      ],
+      "perturbation_types": null,
+      "primary_cell_count": 34323,
+      "published_at": "2024-03-26T17:30:32+00:00",
+      "raw_data_location": "raw.X",
+      "revised_at": "2026-06-11T16:53:00+00:00",
+      "schema_version": "7.1.0",
+      "self_reported_ethnicity": [
+        {
+          "label": "European American",
+          "ontology_term_id": "HANCESTRO:0590"
+        }
+      ],
+      "sex": [
+        {
+          "label": "female",
+          "ontology_term_id": "PATO:0000383"
+        },
+        {
+          "label": "male",
+          "ontology_term_id": "PATO:0000384"
+        }
+      ],
+      "spatial": null,
+      "suspension_type": [
+        "cell"
+      ],
+      "tissue": [
+        {
+          "label": "fovea centralis",
+          "ontology_term_id": "UBERON:0001786",
+          "tissue_type": "tissue"
+        },
+        {
+          "label": "perifoveal part of retina",
+          "ontology_term_id": "UBERON:0018105",
+          "tissue_type": "tissue"
+        }
+      ],
+      "title": "scRNA-seq of foveal and parafoveal retina",
+      "tombstone": false,
+      "x_approximate_distribution": null
+    }
+  ],
+  "description": "We performed single-cell RNA sequencing on four human retinas containing independent foveal (1 mm) and parafoveal (4 mm) libraries.",
+  "doi": "10.1093/hmg/ddab140",
+  "is_pre_analysis": false,
+  "links": [
+    {
+      "link_name": "GSE169047",
+      "link_type": "RAW_DATA",
+      "link_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169047"
+    },
+    {
+      "link_name": "",
+      "link_type": "OTHER",
+      "link_url": "https://github.com/drewvoigt10/RegionalRetina"
+    },
+    {
+      "link_name": "",
+      "link_type": "OTHER",
+      "link_url": "https://singlecell-eye.org/app/spectacle/"
+    }
+  ],
+  "name": "Human photoreceptor cells from different macular subregions have distinct transcriptional profiles",
+  "published_at": "2024-03-26T17:30:32+00:00",
+  "publisher_metadata": {
+    "authors": [
+      {
+        "family": "Voigt",
+        "given": "Andrew P"
+      },
+      {
+        "family": "Mullin",
+        "given": "Nathaniel K"
+      },
+      {
+        "family": "Whitmore",
+        "given": "S Scott"
+      },
+      {
+        "family": "DeLuca",
+        "given": "Adam P"
+      },
+      {
+        "family": "Burnight",
+        "given": "Erin R"
+      },
+      {
+        "family": "Liu",
+        "given": "Xiuying"
+      },
+      {
+        "family": "Tucker",
+        "given": "Budd A"
+      },
+      {
+        "family": "Scheetz",
+        "given": "Todd E"
+      },
+      {
+        "family": "Stone",
+        "given": "Edwin M"
+      },
+      {
+        "family": "Mullins",
+        "given": "Robert F"
+      }
+    ],
+    "is_preprint": false,
+    "journal": "Human Molecular Genetics",
+    "published_at": 1627430400.0,
+    "published_day": 28,
+    "published_month": 7,
+    "published_year": 2021
+  },
+  "revised_at": "2026-06-11T16:53:00+00:00",
+  "revising_in": null,
+  "revision_of": null,
+  "visibility": "PUBLIC"
+}

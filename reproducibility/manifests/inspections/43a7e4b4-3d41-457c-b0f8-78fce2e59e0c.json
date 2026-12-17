@@ -1,0 +1,257 @@
+{
+  "benchmark_key": "vasculature",
+  "dataset_id": "82691839-6879-4810-90f3-67e953f328a3",
+  "dataset_version_id": "43a7e4b4-3d41-457c-b0f8-78fce2e59e0c",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/43a7e4b4-3d41-457c-b0f8-78fce2e59e0c.h5ad",
+    "benchmark_key": "vasculature",
+    "dataset_id": "82691839-6879-4810-90f3-67e953f328a3",
+    "dataset_version_id": "43a7e4b4-3d41-457c-b0f8-78fce2e59e0c",
+    "downloaded_at_utc": "2026-07-24T09:41:48+00:00",
+    "elapsed_seconds": 18.527639851000004,
+    "filesize_bytes": 627867396,
+    "sha256": "0f16be07ab5983469168fe83fa3e0beeaa349c53d552110d3c7cf1ea385bab38"
+  },
+  "inspected_at_utc": "2026-07-24T09:41:51+00:00",
+  "layers": [
+    "raw_counts"
+  ],
+  "obs_columns": [
+    "cellbender_ncount",
+    "cellbender_ngenes",
+    "cellbender_entropy",
+    "cellranger_doublet_scores",
+    "biosample_id",
+    "donor_id",
+    "cell_type_ontology_term_id",
+    "sex_ontology_term_id",
+    "n_umi",
+    "n_genes",
+    "cellranger_percent_mito",
+    "exon_prop",
+    "entropy",
+    "doublet_score",
+    "disease_ontology_term_id",
+    "tissue_ontology_term_id",
+    "assay_ontology_term_id",
+    "is_primary_data",
+    "suspension_type",
+    "tissue_type",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "Asc_aortic_diam_(cm)",
+    "Smoking_status",
+    "Diabetes",
+    "HTN",
+    "COPD",
+    "AVR",
+    "Diagnosis",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 71689
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009922": 71689
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "adipocyte": 71,
+        "endothelial cell": 7261,
+        "endothelial cell of lymphatic vessel": 502,
+        "fibroblast": 8925,
+        "leukocyte": 519,
+        "lymphocyte": 707,
+        "macrophage": 3894,
+        "mesothelial cell": 307,
+        "neuron": 302,
+        "pericyte": 3095,
+        "vascular associated smooth muscle cell": 46106
+      },
+      "unique_count": 11
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000057": 8925,
+        "CL:0000077": 307,
+        "CL:0000115": 7261,
+        "CL:0000136": 71,
+        "CL:0000235": 3894,
+        "CL:0000359": 46106,
+        "CL:0000540": 302,
+        "CL:0000542": 707,
+        "CL:0000669": 3095,
+        "CL:0000738": 519,
+        "CL:0002138": 502
+      },
+      "unique_count": 11
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "40-year-old stage": 6214,
+        "52-year-old stage": 5436,
+        "53-year-old stage": 11720,
+        "55-year-old stage": 11047,
+        "56-year-old stage": 5950,
+        "58-year-old stage": 4948,
+        "63-year-old stage": 14138,
+        "64-year-old stage": 5867,
+        "69-year-old stage": 3526,
+        "71-year-old stage": 2843
+      },
+      "unique_count": 10
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "aortic aneurysm": 32327,
+        "normal": 39362
+      },
+      "unique_count": 2
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "1817": 5436,
+        "1820": 5867,
+        "1825": 6214,
+        "1827": 4948,
+        "608": 5950,
+        "718": 6844,
+        "774": 7366,
+        "Ao12": 7282,
+        "Ao13": 2843,
+        "Ao6": 6772,
+        "C2": 4203,
+        "C3": 4438,
+        "C6": 3526
+      },
+      "unique_count": 13
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 71689
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 37619,
+        "male": 34070
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "nucleus": 71689
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "ascending aorta": 71689
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0001496": 71689
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 35477,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      71689,
+      35477
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 876980,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 2774.0,
+    "row_sum_median": 1164.0,
+    "row_sum_min": 878.0,
+    "sample_rows": 1000,
+    "value_max": 196.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    71689,
+    35477
+  ],
+  "var_columns": [
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      71689,
+      35477
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 860799,
+    "noninteger_fraction": 0.9996619419864567,
+    "row_sum_max": 3034.3583984375,
+    "row_sum_median": 1981.38671875,
+    "row_sum_min": 1561.320068359375,
+    "sample_rows": 1000,
+    "value_max": 7.0289998054504395,
+    "value_min": 1.5420000553131104
+  }
+}

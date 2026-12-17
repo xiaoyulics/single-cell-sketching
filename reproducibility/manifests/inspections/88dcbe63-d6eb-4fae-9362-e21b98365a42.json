@@ -1,0 +1,264 @@
+{
+  "benchmark_key": "bone_marrow",
+  "dataset_id": "0bd1a1de-3aee-40e0-b2ec-86c7a30c7149",
+  "dataset_version_id": "88dcbe63-d6eb-4fae-9362-e21b98365a42",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/88dcbe63-d6eb-4fae-9362-e21b98365a42.h5ad",
+    "benchmark_key": "bone_marrow",
+    "dataset_id": "0bd1a1de-3aee-40e0-b2ec-86c7a30c7149",
+    "dataset_version_id": "88dcbe63-d6eb-4fae-9362-e21b98365a42",
+    "downloaded_at_utc": "2026-07-24T09:23:45+00:00",
+    "elapsed_seconds": 40.418106553999905,
+    "filesize_bytes": 573891086,
+    "sha256": "f87288dda2442fa7815b6f9971ab0bec73c767d0a377a977864da11bc49a46a5"
+  },
+  "inspected_at_utc": "2026-07-24T09:23:45+00:00",
+  "layers": [],
+  "obs_columns": [
+    "age",
+    "cell",
+    "free_annotation",
+    "method",
+    "donor_id",
+    "n_genes",
+    "subtissue",
+    "n_counts",
+    "louvain",
+    "leiden",
+    "assay_ontology_term_id",
+    "disease_ontology_term_id",
+    "cell_type_ontology_term_id",
+    "tissue_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "sex_ontology_term_id",
+    "is_primary_data",
+    "suspension_type",
+    "tissue_type",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v2": 40220
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009899": 40220
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "basophil": 124,
+        "erythroblast": 2360,
+        "erythroid progenitor cell, mammalian": 409,
+        "granulocyte": 11056,
+        "granulocytopoietic cell": 7599,
+        "hematopoietic precursor cell": 2144,
+        "immature B cell": 826,
+        "late pro-B cell": 532,
+        "macrophage": 988,
+        "megakaryocyte-erythroid progenitor cell": 1874,
+        "monocyte": 2393,
+        "naive B cell": 398,
+        "naive T cell": 1568,
+        "natural killer cell": 149,
+        "plasma cell": 445,
+        "precursor B cell": 915,
+        "proerythroblast": 3613,
+        "promonocyte": 2827
+      },
+      "unique_count": 18
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000050": 1874,
+        "CL:0000094": 11056,
+        "CL:0000235": 988,
+        "CL:0000547": 3613,
+        "CL:0000559": 2827,
+        "CL:0000576": 2393,
+        "CL:0000623": 149,
+        "CL:0000765": 2360,
+        "CL:0000767": 124,
+        "CL:0000786": 445,
+        "CL:0000788": 398,
+        "CL:0000816": 826,
+        "CL:0000817": 915,
+        "CL:0000898": 1568,
+        "CL:0001066": 409,
+        "CL:0002048": 532,
+        "CL:0002191": 7599,
+        "CL:0008001": 2144
+      },
+      "unique_count": 18
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "18-month-old stage": 6712,
+        "20-month-old stage and over": 26991,
+        "3-month-old stage": 3490,
+        "4-week-old stage": 3027
+      },
+      "unique_count": 4
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 40220
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "1-M-62": 1484,
+        "1-M-63": 1543,
+        "18-F-50": 1368,
+        "18-F-51": 1633,
+        "18-M-52": 2650,
+        "18-M-53": 1061,
+        "21-F-54": 2641,
+        "21-F-55": 2575,
+        "24-M-58": 2308,
+        "24-M-59": 1529,
+        "24-M-60": 2480,
+        "24-M-61": 1962,
+        "3-F-56": 1645,
+        "3-F-57": 1845,
+        "30-M-2": 7324,
+        "30-M-3": 3166,
+        "30-M-5": 3006
+      },
+      "unique_count": 17
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "False": 40220
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 11707,
+        "male": 28513
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 40220
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "bone marrow": 40220
+      },
+      "unique_count": 1
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0002371": 40220
+      },
+      "unique_count": 1
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_tsne",
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 17943,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      40220,
+      17943
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1760182,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 39636.0,
+    "row_sum_median": 5471.5,
+    "row_sum_min": 1161.0,
+    "sample_rows": 1000,
+    "value_max": 2973.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    40220,
+    17943
+  ],
+  "var_columns": [
+    "n_cells",
+    "means",
+    "dispersions",
+    "dispersions_norm",
+    "highly_variable",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      40220,
+      17943
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1760182,
+    "noninteger_fraction": 0.9886142455723329,
+    "row_sum_max": 9155.3955078125,
+    "row_sum_median": 4884.6337890625,
+    "row_sum_min": 1318.690673828125,
+    "sample_rows": 1000,
+    "value_max": 10.0,
+    "value_min": 0.1320507526397705
+  }
+}

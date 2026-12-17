@@ -1,0 +1,18 @@
+{
+  "dataset": "salivary",
+  "n_cells": 39807,
+  "n_features_total": 60606,
+  "n_types": 25,
+  "n_rare_2pct": 16,
+  "n_rare_05pct": 9,
+  "n_donors": 4,
+  "discreteness_silhouette": 0.1854225003061847,
+  "full_kmeans_ari_seed0": 0.3926789311986864,
+  "full_kmeans_ari_mean6": 0.439549158828568,
+  "full_kmeans_ari_sd6": 0.02965827136177506,
+  "full_kmeans_ami_mean6": 0.701807528653363,
+  "deff_median_ridge": 26.469170555081746,
+  "max_leverage_mult": 8.637974090418524,
+  "top1pct_leverage_share": 0.055022215331580915,
+  "top3_abundant_mass_share": 0.5439244354008089
+}

@@ -1,0 +1,230 @@
+{
+  "benchmark_key": "retina",
+  "dataset_id": "f5be9ed2-5d41-4a52-91e4-4ff24ff84900",
+  "dataset_version_id": "5d37ddd9-06bf-4e8b-bfde-3f07fd49e774",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/5d37ddd9-06bf-4e8b-bfde-3f07fd49e774.h5ad",
+    "benchmark_key": "retina",
+    "dataset_id": "f5be9ed2-5d41-4a52-91e4-4ff24ff84900",
+    "dataset_version_id": "5d37ddd9-06bf-4e8b-bfde-3f07fd49e774",
+    "downloaded_at_utc": "2026-07-24T09:22:54+00:00",
+    "elapsed_seconds": 19.95435370600012,
+    "filesize_bytes": 264438607,
+    "sha256": "e0f80faf49ff54c7b07e5527f25737238a1598b148ea040e7344ee7bd8a212c6"
+  },
+  "inspected_at_utc": "2026-07-24T09:22:54+00:00",
+  "layers": [],
+  "obs_columns": [
+    "region",
+    "author_cell_type",
+    "tissue_ontology_term_id",
+    "tissue_type",
+    "assay_ontology_term_id",
+    "disease_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "sex_ontology_term_id",
+    "donor_id",
+    "development_stage_ontology_term_id",
+    "suspension_type",
+    "cell_type_ontology_term_id",
+    "is_primary_data",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 34323
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009922": 34323
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "Mueller cell": 8446,
+        "amacrine cell": 716,
+        "cone retinal bipolar cell": 10510,
+        "microglial cell": 177,
+        "pericyte": 306,
+        "retina horizontal cell": 1315,
+        "retinal astrocyte": 373,
+        "retinal blood vessel endothelial cell": 579,
+        "retinal cone cell": 541,
+        "retinal ganglion cell": 6133,
+        "retinal rod cell": 3152,
+        "rod bipolar cell": 2075
+      },
+      "unique_count": 12
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000129": 177,
+        "CL:0000561": 716,
+        "CL:0000573": 541,
+        "CL:0000604": 3152,
+        "CL:0000636": 8446,
+        "CL:0000669": 306,
+        "CL:0000740": 6133,
+        "CL:0000745": 1315,
+        "CL:0000751": 2075,
+        "CL:0000752": 10510,
+        "CL:0002585": 579,
+        "CL:4033015": 373
+      },
+      "unique_count": 12
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "59-year-old stage": 10535,
+        "63-year-old stage": 12470,
+        "71-year-old stage": 7396,
+        "78-year-old stage": 3922
+      },
+      "unique_count": 4
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "macular degeneration": 3922,
+        "normal": 30401
+      },
+      "unique_count": 2
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "donor_5_GSE169047": 10535,
+        "donor_6_GSE169047": 12470,
+        "donor_7_GSE169047": 3922,
+        "donor_8_GSE169047": 7396
+      },
+      "unique_count": 4
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 34323
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 12470,
+        "male": 21853
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 34323
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "fovea centralis": 5956,
+        "perifoveal part of retina": 28367
+      },
+      "unique_count": 2
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0001786": 5956,
+        "UBERON:0018105": 28367
+      },
+      "unique_count": 2
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 32345,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      34323,
+      32345
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 1549286,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 29745.0,
+    "row_sum_median": 2183.5,
+    "row_sum_min": 505.0,
+    "sample_rows": 1000,
+    "value_max": 4961.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    34323,
+    32345
+  ],
+  "var_columns": [
+    "gene_symbols",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      34323,
+      32345
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 1549286,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 4338.13037109375,
+    "row_sum_median": 2119.71337890625,
+    "row_sum_min": 1122.411865234375,
+    "sample_rows": 1000,
+    "value_max": 7.995741367340088,
+    "value_min": 0.2876071035861969
+  }
+}

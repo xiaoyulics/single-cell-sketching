@@ -1,0 +1,205 @@
+{
+  "benchmark_key": "retina",
+  "dataset_id": "856c1b98-5727-49da-bf0f-151bdb8cb056",
+  "dataset_version_id": "20236e1d-6c4d-451d-b6eb-a8f58075e6c3",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/20236e1d-6c4d-451d-b6eb-a8f58075e6c3.h5ad",
+    "benchmark_key": "retina",
+    "dataset_id": "856c1b98-5727-49da-bf0f-151bdb8cb056",
+    "dataset_version_id": "20236e1d-6c4d-451d-b6eb-a8f58075e6c3",
+    "downloaded_at_utc": "2026-07-24T09:39:00+00:00",
+    "elapsed_seconds": 1.9375797119999945,
+    "filesize_bytes": 54661565,
+    "sha256": "3a310f4bdf4c5ffb6663249150952dd4b04afc8a33a32570dffa53483ca966e3"
+  },
+  "inspected_at_utc": "2026-07-24T09:39:00+00:00",
+  "layers": [],
+  "obs_columns": [
+    "CellType",
+    "assay_ontology_term_id",
+    "cell_type_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "donor_id",
+    "disease_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "is_primary_data",
+    "sex_ontology_term_id",
+    "suspension_type",
+    "tissue_ontology_term_id",
+    "tissue_type",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 20091
+      },
+      "unique_count": 1
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0009922": 20091
+      },
+      "unique_count": 1
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "amacrine cell": 497,
+        "macroglial cell": 5276,
+        "microglial cell": 62,
+        "retina horizontal cell": 146,
+        "retinal bipolar neuron": 3155,
+        "retinal blood vessel endothelial cell": 85,
+        "retinal cone cell": 211,
+        "retinal ganglion cell": 1514,
+        "retinal rod cell": 9145
+      },
+      "unique_count": 9
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000126": 5276,
+        "CL:0000129": 62,
+        "CL:0000561": 497,
+        "CL:0000573": 211,
+        "CL:0000604": 9145,
+        "CL:0000740": 1514,
+        "CL:0000745": 146,
+        "CL:0000748": 3155,
+        "CL:0002585": 85
+      },
+      "unique_count": 9
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "68-year-old stage": 4270,
+        "71-year-old stage": 9258,
+        "86-year-old stage": 6563
+      },
+      "unique_count": 3
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 20091
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "donor_1": 4270,
+        "donor_2": 9258,
+        "donor_3": 6563
+      },
+      "unique_count": 3
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "True": 20091
+      },
+      "unique_count": 1
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "male": 20091
+      },
+      "unique_count": 1
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 20091
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "macula lutea": 10005,
+        "peripheral region of retina": 10086
+      },
+      "unique_count": 2
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0000053": 10005,
+        "UBERON:0013682": 10086
+      },
+      "unique_count": 2
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_pca_harmony",
+    "X_tsne",
+    "X_umap"
+  ],
+  "raw_present": false,
+  "raw_var_count": null,
+  "raw_x": null,
+  "raw_x_value_profile": null,
+  "schema_version": "1.0",
+  "shape": [
+    20091,
+    19263
+  ],
+  "var_columns": [
+    "name",
+    "gene_symbols",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      20091,
+      19263
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 937526,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 10712.0,
+    "row_sum_median": 880.0,
+    "row_sum_min": 309.0,
+    "sample_rows": 1000,
+    "value_max": 223.0,
+    "value_min": 1.0
+  }
+}

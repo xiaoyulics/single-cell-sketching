@@ -1,0 +1,352 @@
+{
+  "benchmark_key": "salivary",
+  "dataset_id": "f01bdd17-4902-40f5-86e3-240d66dd2587",
+  "dataset_version_id": "a9f49247-9866-422e-a9c3-d315f6e99369",
+  "download": {
+    "asset_url": "https://datasets.cellxgene.cziscience.com/a9f49247-9866-422e-a9c3-d315f6e99369.h5ad",
+    "benchmark_key": "salivary",
+    "dataset_id": "f01bdd17-4902-40f5-86e3-240d66dd2587",
+    "dataset_version_id": "a9f49247-9866-422e-a9c3-d315f6e99369",
+    "downloaded_at_utc": "2026-07-24T09:18:14+00:00",
+    "elapsed_seconds": 117.90266164399998,
+    "filesize_bytes": 1801698900,
+    "sha256": "081d5e37a19a25e55f185298cdc3d066e2741e8efd661b161edb1d8ebb1993b7"
+  },
+  "inspected_at_utc": "2026-07-24T09:18:27+00:00",
+  "layers": [
+    "decontXcounts",
+    "scale_data"
+  ],
+  "obs_columns": [
+    "donor_id",
+    "tissue_in_publication",
+    "anatomical_position",
+    "method",
+    "cdna_plate",
+    "library_plate",
+    "notes",
+    "cdna_well",
+    "assay_ontology_term_id",
+    "sample_id",
+    "replicate",
+    "10X_run",
+    "ambient_removal",
+    "donor_method",
+    "donor_assay",
+    "donor_tissue",
+    "donor_tissue_assay",
+    "cell_type_ontology_term_id",
+    "compartment",
+    "broad_cell_class",
+    "free_annotation",
+    "manually_annotated",
+    "published_2022",
+    "n_genes_by_counts",
+    "total_counts",
+    "total_counts_mt",
+    "pct_counts_mt",
+    "total_counts_ercc",
+    "pct_counts_ercc",
+    "_scvi_batch",
+    "_scvi_labels",
+    "scvi_leiden_donorassay_full",
+    "ethnicity_original",
+    "scvi_leiden_res05_tissue",
+    "sample_number",
+    "suspension_type",
+    "tissue_type",
+    "disease_ontology_term_id",
+    "is_primary_data",
+    "tissue_ontology_term_id",
+    "sex_ontology_term_id",
+    "self_reported_ethnicity_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "obs_names_unique": true,
+  "obs_summary": {
+    "assay": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "10x 3' v3": 38216,
+        "Smart-seq2": 1605
+      },
+      "unique_count": 2
+    },
+    "assay_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "EFO:0008931": 1605,
+        "EFO:0009922": 38216
+      },
+      "unique_count": 2
+    },
+    "cell_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "B cell": 4948,
+        "CD4-positive, alpha-beta T cell": 1886,
+        "CD8-positive, alpha-beta T cell": 4065,
+        "T cell": 193,
+        "acinar cell of salivary gland": 12237,
+        "adventitial cell": 460,
+        "basal cell": 1182,
+        "classical monocyte": 43,
+        "duct epithelial cell": 3889,
+        "endothelial cell": 1629,
+        "endothelial cell of artery": 116,
+        "endothelial cell of lymphatic vessel": 546,
+        "fibroblast": 4467,
+        "hematopoietic precursor cell": 1,
+        "intermediate monocyte": 42,
+        "ionocyte": 142,
+        "leukocyte": 6,
+        "macrophage": 1623,
+        "mast cell": 45,
+        "mature NK T cell": 23,
+        "monocyte": 99,
+        "myeloid dendritic cell": 1,
+        "myoepithelial cell": 216,
+        "natural killer cell": 73,
+        "neutrophil": 243,
+        "non-classical monocyte": 1,
+        "pericyte": 3,
+        "plasma cell": 583,
+        "salivary gland cell": 2,
+        "tissue-resident macrophage": 654,
+        "vascular associated smooth muscle cell": 403
+      },
+      "unique_count": 31
+    },
+    "cell_type_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "CL:0000057": 4467,
+        "CL:0000068": 3889,
+        "CL:0000084": 193,
+        "CL:0000097": 45,
+        "CL:0000115": 1629,
+        "CL:0000185": 216,
+        "CL:0000235": 1623,
+        "CL:0000236": 4948,
+        "CL:0000359": 403,
+        "CL:0000576": 99,
+        "CL:0000623": 73,
+        "CL:0000624": 1886,
+        "CL:0000625": 4065,
+        "CL:0000646": 1182,
+        "CL:0000669": 3,
+        "CL:0000738": 6,
+        "CL:0000775": 243,
+        "CL:0000782": 1,
+        "CL:0000786": 583,
+        "CL:0000814": 23,
+        "CL:0000860": 43,
+        "CL:0000864": 654,
+        "CL:0000875": 1,
+        "CL:0002138": 546,
+        "CL:0002393": 42,
+        "CL:0002503": 460,
+        "CL:0002623": 12237,
+        "CL:0005006": 142,
+        "CL:0008001": 1,
+        "CL:0009005": 2,
+        "CL:1000413": 116
+      },
+      "unique_count": 31
+    },
+    "development_stage": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "45-year-old stage": 3854,
+        "59-year-old stage": 18933,
+        "60-year-old stage": 7707,
+        "69-year-old stage": 9327
+      },
+      "unique_count": 4
+    },
+    "disease": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "normal": 39821
+      },
+      "unique_count": 1
+    },
+    "donor_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14": 18933,
+        "TSP21": 3854,
+        "TSP25": 7707,
+        "TSP7": 9327
+      },
+      "unique_count": 4
+    },
+    "is_primary_data": {
+      "dtype": "bool",
+      "missing_count": 0,
+      "top_values": {
+        "False": 39821
+      },
+      "unique_count": 1
+    },
+    "sample_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "TSP14_SalivaryGland_Parotid_10X_1_1": 11257,
+        "TSP14_SalivaryGland_Sublingual_10X_1_1": 6700,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133793_D102109_Endothelial": 71,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133793_D102109_Epithelial": 51,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133793_D102109_Immune": 6,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133793_D102109_Stromal": 55,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133794_B002623_Endothelial": 54,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133794_B002623_Epithelial": 59,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133794_B002623_Immune": 76,
+        "TSP14_Salivary_Gland_Parotid_SS2_B133794_B002623_Stromal": 58,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B133795_D102117_Endothelial": 79,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B133795_D102117_Epithelial": 76,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B133795_D102117_Immune": 72,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B133795_D102117_Stromal": 58,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B134101_D102110_Endothelial": 71,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B134101_D102110_Epithelial": 65,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B134101_D102110_Immune": 68,
+        "TSP14_Salivary_Gland_Sublingual_SS2_B134101_D102110_Stromal": 57,
+        "TSP21_SalivaryGland_Parotid_10X_1_1": 1712,
+        "TSP21_SalivaryGland_Submandibular_10X_1_1": 2142,
+        "TSP25_SalivaryGland_Sublingual_10X_1_1": 4303,
+        "TSP25_SalivaryGland_Submandibular_10X_1_1": 3404,
+        "TSP7_SalivaryGland_Parotid_10X_1_1": 5321,
+        "TSP7_SalivaryGland_Parotid_10X_1_2": 3377,
+        "TSP7_Salivary_Gland_Parotid_SS2_B134146_B133702_Immune": 200,
+        "TSP7_Salivary_Gland_Parotid_SS2_B134147_B133914_Endothelial": 151,
+        "TSP7_Salivary_Gland_Parotid_SS2_B134159_B133912_Epithelial": 278
+      },
+      "unique_count": 27
+    },
+    "sex": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "female": 13181,
+        "male": 26640
+      },
+      "unique_count": 2
+    },
+    "suspension_type": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "cell": 39821
+      },
+      "unique_count": 1
+    },
+    "tissue": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "parotid gland": 22726,
+        "sublingual gland": 11549,
+        "submandibular gland": 5546
+      },
+      "unique_count": 3
+    },
+    "tissue_ontology_term_id": {
+      "dtype": "category",
+      "missing_count": 0,
+      "top_values": {
+        "UBERON:0001736": 5546,
+        "UBERON:0001831": 22726,
+        "UBERON:0001832": 11549
+      },
+      "unique_count": 3
+    }
+  },
+  "obsm": [
+    "X_pca",
+    "X_scvi",
+    "X_tissue_uncorrected_umap",
+    "X_umap",
+    "X_umap_scvi_full_donorassay",
+    "X_umap_tissue_scvi_donorassay",
+    "X_uncorrected_umap"
+  ],
+  "raw_present": true,
+  "raw_var_count": 60606,
+  "raw_x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      39821,
+      60606
+    ]
+  },
+  "raw_x_value_profile": {
+    "nnz": 2534635,
+    "noninteger_fraction": 0.0,
+    "row_sum_max": 13371144.0,
+    "row_sum_median": 2043483.0,
+    "row_sum_min": 5336.0,
+    "sample_rows": 1000,
+    "value_max": 3320909.0,
+    "value_min": 1.0
+  },
+  "schema_version": "1.0",
+  "shape": [
+    39821,
+    60606
+  ],
+  "var_columns": [
+    "ensembl_id",
+    "genome",
+    "mt",
+    "ercc",
+    "n_cells_by_counts",
+    "mean_counts",
+    "pct_dropout_by_counts",
+    "total_counts",
+    "mean",
+    "std",
+    "feature_is_filtered",
+    "feature_name",
+    "feature_reference",
+    "feature_biotype",
+    "feature_length",
+    "feature_type"
+  ],
+  "var_names_unique": true,
+  "x": {
+    "dtype": "float32",
+    "format": "csr",
+    "python_type": "anndata._core.sparse_dataset.CSRDataset",
+    "shape": [
+      39821,
+      60606
+    ]
+  },
+  "x_value_profile": {
+    "nnz": 2534635,
+    "noninteger_fraction": 1.0,
+    "row_sum_max": 3911.287109375,
+    "row_sum_median": 2006.300537109375,
+    "row_sum_min": 200.94970703125,
+    "sample_rows": 1000,
+    "value_max": 8.572033882141113,
+    "value_min": 0.0007470689597539604
+  }
+}

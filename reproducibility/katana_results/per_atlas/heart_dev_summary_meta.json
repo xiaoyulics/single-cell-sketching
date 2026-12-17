@@ -1,0 +1,18 @@
+{
+  "dataset": "heart_dev",
+  "n_cells": 49769,
+  "n_features_total": 22965,
+  "n_types": 21,
+  "n_rare_2pct": 11,
+  "n_rare_05pct": 9,
+  "n_donors": 36,
+  "discreteness_silhouette": 0.2120535294423883,
+  "full_kmeans_ari_seed0": 0.4525642801349452,
+  "full_kmeans_ari_mean6": 0.5221289733437741,
+  "full_kmeans_ari_sd6": 0.0581733350016033,
+  "full_kmeans_ami_mean6": 0.7323322575269704,
+  "deff_median_ridge": 28.318714100219314,
+  "max_leverage_mult": 20.873938756436903,
+  "top1pct_leverage_share": 0.07786359338448762,
+  "top3_abundant_mass_share": 0.6426289457292692
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Raw single-cell count assets (downloaded via katana_download_assets.py)
+sc_sketch_data/
+*.h5ad
+*.npz
+logs/
