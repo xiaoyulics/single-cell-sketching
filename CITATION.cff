@@ -29,6 +29,7 @@ authors:
 preferred-citation:
   type: article
   title: "Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees"
+  journal: "To appear in arXiv"
   year: 2026
   authors:
     - given-names: Xiaoyu

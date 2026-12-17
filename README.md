@@ -228,7 +228,7 @@ If you find `scsketch` or our theoretical and empirical analyses useful in your 
 @article{li2026randomized,
   title   = {Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees},
   author  = {Li, Xiaoyu and Thompson, Luke and Gao, Zheng and Shi, Dai and Jiang, Jiaojiao and Gao, Junbin and Han, Andi},
-  journal = {bioRxiv},
+  journal = {To appear in arXiv},
   year    = {2026}
 }
 ```
