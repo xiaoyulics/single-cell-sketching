@@ -1,5 +1,6 @@
 # Randomized Subsampling for Single-Cell Data: From Geometric Fidelity to Statistical Guarantees
 
+[![Paper (PDF)](https://img.shields.io/badge/Paper-PDF-B31B1B.svg)](paper/Randomized_Subsampling_for_Single_Cell.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](pyproject.toml)
 [![AnnData / Scanpy](https://img.shields.io/badge/Ecosystem-Scanpy%20%7C%20AnnData-1f77b4.svg)](src/scsketch/anndata_api.py)
